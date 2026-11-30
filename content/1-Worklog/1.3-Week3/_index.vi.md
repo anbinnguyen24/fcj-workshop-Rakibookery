@@ -1,6 +1,6 @@
 ---
 title: "Worklog tuần 3"
-date: 2026-08-17
+date: 2026-10-26
 weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
@@ -10,30 +10,35 @@ pre: " <b> 1.3. </b> "
 
 * Ôn lại kiến thức cơ bản về AWS Cloud Computing.
 * Xem video nội dung lý thuyết của module 02 trên youtube AWS Study Group.
-
+* Tìm hiểu làm quen quản trị quyền truy cập với AWS Identity and Access Management (IAM)
+* Tìm hiểu làm quen với Amazon Virtual Private Cloud (VPC)
 
 ### Các công việc đã làm trong tuần này:
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |:---:|---|:---:|:---:|---|
-| 2 | - Tiếp tục học khóa AWS Certified Cloud Practitioner (CLF-C02).<br>&emsp; - Học phần Getting Started with AWS.<br>&emsp; - Tìm hiểu các khái niệm cơ bản về Cloud Computing và nền tảng AWS.<br>&emsp; - Tìm hiểu cách người dùng và doanh nghiệp bắt đầu sử dụng các dịch vụ AWS.<br>&emsp; - Học về Digital Transformation và cách Cloud Computing hỗ trợ doanh nghiệp đổi mới, phát triển.<br>&emsp; - Tìm hiểu các lợi ích chính của Cloud Computing bao gồm khả năng mở rộng (Scalability), tính linh hoạt (Flexibility), triển khai nhanh (Agility) và tối ưu chi phí (Cost Optimization).<br>&emsp; - Ôn lại các kiến thức AWS cơ bản đã học. | 17/08/2026 | 17/08/2026 | [AWS Certified Cloud Practitioner CLF-C02 Full Course - ExamPro](https://www.youtube.com/watch?v=7HKot-brXFE) |
-| 4 | - Tiếp tục học khóa AWS Certified Cloud Practitioner (CLF-C02).<br>&emsp; - Ôn tập các khái niệm về AWS Cloud và các nhóm dịch vụ chính trong AWS.<br>&emsp; - Tìm hiểu cách các dịch vụ AWS hỗ trợ doanh nghiệp xây dựng, triển khai và quản lý ứng dụng trên nền tảng Cloud.<br>&emsp; - Học sự khác biệt giữa mô hình Cloud Computing và hạ tầng truyền thống On-premises.<br>&emsp; - Tìm hiểu Scalability, Elasticity, Availability và mô hình thanh toán Pay-as-you-go.<br>&emsp; - Ôn lại các kiến thức cần dùng cho phần kiến trúc và hạ tầng AWS. | 19/08/2026 | 19/08/2026 | [AWS Certified Cloud Practitioner CLF-C02 Full Course - ExamPro](https://www.youtube.com/watch?v=7HKot-brXFE) |
-| 6 | - Theo dõi các thông tin cập nhật chính thức từ AWS để bổ sung kiến thức ngoài nội dung chứng chỉ.<br>&emsp; - Đọc và cập nhật thông tin từ AWS Weekly Roundup và AWS What's New.<br>&emsp; - Tìm hiểu các dịch vụ mới và các tính năng được AWS cập nhật.<br>&emsp; - Tìm hiểu về Amazon EC2 Application Status Checks và cách AWS kiểm tra tình trạng hoạt động của ứng dụng trên EC2 Instance.<br>&emsp; - Tìm hiểu về Amazon EC2 Auto Scaling Batch Instance Termination và cách cải thiện việc quản lý nhiều EC2 Instance trong quá trình Scale Down.<br>&emsp; - Hình thành thói quen theo dõi các nguồn chính thức của AWS để cập nhật kiến thức Cloud thường xuyên. | 21/08/2026 | 21/08/2026 | [AWS Weekly Roundup](AWS_WEEKLY_LINK)<br>[Amazon EC2 Application Status Checks](EC2_STATUS_LINK)<br>[EC2 Auto Scaling Batch Instance Termination](AUTO_SCALING_LINK) |
+| 2 | - Xem video nội dung lý thuyết của module 02 trên youtube AWS Study Group.<br>&emsp; - Tìm hiểu các khái niệm cơ bản về AWS Virtual Private Cloud.<br>&emsp; - Tìm hiểu các khái niệm cơ bản của các thành phần chạy bên trong VPCS.<br>&emsp; - Ôn lại các kiến thức AWS cơ bản đã học. | 26/10/2026 | 27/10/2026 | [Module 02-01](https://www.youtube.com/watch?v=O9Ac_vGHquM&list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&index=26)  <br> [Module 02-02](https://www.youtube.com/watch?v=BPuD1l2hEQ4&list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&index=26) <br> [Module 02-03](https://www.youtube.com/watch?v=CXU8D3kyxIc&list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&index=27) |
+| 4 | - Tìm hiểu làm quen quản trị quyền truy cập với AWS Identity and Access Management (IAM).<br>&emsp; - Tìm hiểu cách tạo IAM Group và IAM User.<br>&emsp; - Tìm hiểu cách tạo IAM Role và IAM User.<br>&emsp; - Tìm hiểu cách chuyển đổi IAM Role.<br>&emsp; - Làm quen cách dọn dẹp tài nguyên | 28/10/2026 | 29/10/2026 | [Quản trị quyền truy cập với AWS Identity and Access Management (IAM)](https://000002.awsfcaj.com/vi/) |
+| 6 | - Tìm hiểu làm quen với Amazon Virtual Private Cloud (VPC) và AWS Site-to-Site VPN
+. | 30/10/2026 | 31/10/2026 | [Bắt đầu với Amazon Virtual Private Cloud (VPC) và AWS Site-to-Site VPN](https://000003.awsfcaj.com/vi/) |
 
 ### Kết quả đạt được tuần 3:
 
 &emsp;◉ Thứ 2:
-<br>&emsp;&emsp;○ Hiểu được các khái niệm cơ bản về AWS Cloud Computing và cách bắt đầu làm việc với nền tảng AWS.
-<br>&emsp;&emsp;○ Hiểu được vai trò của Cloud Computing trong quá trình Digital Transformation.
-<br>&emsp;&emsp;○ Nắm được các lợi ích chính của Cloud như khả năng mở rộng, linh hoạt, triển khai nhanh và tối ưu chi phí.
+<br>&emsp;&emsp;○ Hiểu được các khái niệm cơ bản về  AWS Virtual Private Cloud.
+<br>&emsp;&emsp;○ Nắm được sơ về khái niệm và kiến trúc mạng ảo Amazon VPC
+<br>&emsp;&emsp;○ Nắm sơ bộ nguyên lý cấp quyền truy cập Internet với Internet Gateway, NAT Gateway và kết nối nội bộ bằng VPC Endpoint.
 
 &emsp;◉ Thứ 4:
-<br>&emsp;&emsp;○ Ôn lại AWS Cloud và các nhóm dịch vụ chính.
-<br>&emsp;&emsp;○ Hiểu cách Cloud Computing giúp doanh nghiệp triển khai nhanh hơn, quản lý tài nguyên và vận hành tốt hơn.
-<br>&emsp;&emsp;○ Nắm được các khái niệm cần dùng khi học tiếp về kiến trúc và hạ tầng AWS.
+<br>&emsp;&emsp;○ Làm quen các quản trị quyền truy cập với AWS Identity and Access Management (IAM).
+<br>&emsp;&emsp;○ Hiểu cách tạo IAM Group và IAM User.
+<br>&emsp;&emsp;○ Hiểu cách tạo IAM Role và IAM User.
+<br>&emsp;&emsp;○ Hiểu cách chuyển đổi IAM Role.
+<br>&emsp;&emsp;○ Nắm cách làm quen dọn dẹp tài nguyên trên IAM.
 
 &emsp;◉ Thứ 6:
-<br>&emsp;&emsp;○ Cập nhật kiến thức về các tính năng và dịch vụ mới của AWS thông qua các nguồn chính thức.
-<br>&emsp;&emsp;○ Hiểu cách EC2 Application Status Checks theo dõi tình trạng ứng dụng chạy trên EC2.
-<br>&emsp;&emsp;○ Hiểu cách EC2 Auto Scaling Batch Instance Termination hỗ trợ quản lý nhiều instance khi giảm quy mô.
-<br>&emsp;&emsp;○ Xây dựng thói quen thường xuyên theo dõi các thông báo cập nhật từ AWS để duy trì kiến thức Cloud.
+<br>&emsp;&emsp;○ Làm quen cách tạo và thiết lập VPC.
+<br>&emsp;&emsp;○ Hiểu rõ khái niệm và làm quen cách thiết lập tường lửa trong VPC.
+<br>&emsp;&emsp;○ Làm quen cách triển khai Amazon EC2 Instances.
+<br>&emsp;&emsp;○ Làm quen cách cấu hình Site to Site VPN
+<br>&emsp;&emsp;○ Tiếp cận và làm quen với khái niệm mới là Infrastructure as Code Templates

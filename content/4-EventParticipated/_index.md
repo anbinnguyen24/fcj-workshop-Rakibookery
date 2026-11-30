@@ -38,3 +38,47 @@ pre: " <b> 4. </b> "
 &emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City
 
 &emsp;**Role:** Attendee
+
+---
+
+### [Event 4](4.4-Event4/)
+&emsp;**Event Name:** Prove It - Day 1
+
+&emsp;**Date & Time:**
+
+&emsp;**Location:**
+
+&emsp;**Role:** Attendee
+
+---
+
+### [Event 5](4.5-Event5/)
+&emsp;**Event Name:** Prove It - Day 2
+
+&emsp;**Date & Time:**
+
+&emsp;**Location:**
+
+&emsp;**Role:** Attendee
+
+---
+
+### [Event 6](4.6-Event6/)
+&emsp;**Event Name:** Prove It - Day 3
+
+&emsp;**Date & Time:**
+
+&emsp;**Location:**
+
+&emsp;**Role:** Attendee
+
+---
+
+### [Event 7](4.7-Event7/)
+&emsp;**Event Name:** AWS Builder Community Day
+
+&emsp;**Date & Time:**
+
+&emsp;**Location:**
+
+&emsp;**Role:** Attendee

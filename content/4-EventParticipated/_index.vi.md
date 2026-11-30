@@ -40,3 +40,47 @@ pre: " <b> 4. </b> "
 &emsp;**Địa điểm:** Tầng 26, Tòa nhà Bitexco, 02 Hải Triều, Phường Sài Gòn, TP. Hồ Chí Minh
 
 &emsp;**Vai trò:** Người tham dự
+
+---
+
+### [Event 4](4.4-Event4/)
+&emsp;**Tên sự kiện:** Prove It - Day 1
+
+&emsp;**Thời gian:**
+
+&emsp;**Địa điểm:**
+
+&emsp;**Vai trò:** Người tham dự
+
+---
+
+### [Event 5](4.5-Event5/)
+&emsp;**Tên sự kiện:** Prove It - Day 2
+
+&emsp;**Thời gian:**
+
+&emsp;**Địa điểm:**
+
+&emsp;**Vai trò:** Người tham dự
+
+---
+
+### [Event 6](4.6-Event6/)
+&emsp;**Tên sự kiện:** Prove It - Day 3
+
+&emsp;**Thời gian:**
+
+&emsp;**Địa điểm:**
+
+&emsp;**Vai trò:** Người tham dự
+
+---
+
+### [Event 7](4.7-Event7/)
+&emsp;**Tên sự kiện:** AWS Builder Community Day
+
+&emsp;**Thời gian:**
+
+&emsp;**Địa điểm:**
+
+&emsp;**Vai trò:** Người tham dự

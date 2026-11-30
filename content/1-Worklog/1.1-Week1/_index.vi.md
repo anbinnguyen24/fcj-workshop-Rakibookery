@@ -24,10 +24,10 @@ pre: " <b> 1.1. </b> "
 
 ### Kết quả đạt được tuần 1:
 
-&emsp;◉ Thứ 4:
+&emsp;◉ Thứ 2:
 <br>&emsp;&emsp;○ Biết cách tạo AWS Workshop, sửa lỗi khi build trang và dùng Workshop để ghi nhật ký hoặc ghi lại trải nghiệm bản thân.
 
-&emsp;◉ Thứ 5:
+&emsp;◉ Thứ 4:
 <br>&emsp;&emsp;○ Nắm được kiến thức cơ bản về FCAJ, Cloud Computing, IaaS, PaaS và SaaS. Tạo tài khoản AWS và dùng AWS Management Console.
 <br>&emsp;&emsp;○ Hiểu sự khác biệt giữa Root User và IAM User, bật MFA cho Root User.
 

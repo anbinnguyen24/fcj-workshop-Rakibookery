@@ -25,11 +25,11 @@ chapter: false
 
 &emsp; **Thời gian thực tập:** Từ ngày 12/10/2026  đến ngày 05/12/2026
 
-![Your profile picture](/fcj-workshop-nhat/images/vanan_avatar.jpg)
+![Your profile picture](images/vanan_avatar.jpg)
 
 
 
-### Nội dung báo cáô
+### Nội dung báo cáo
 
 1.  [Nhật ký làm việc](1-Worklog/)
 2.  [Bản đề xuất](2-Proposal/)
