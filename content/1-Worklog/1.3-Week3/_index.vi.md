@@ -9,11 +9,8 @@ pre: " <b> 1.3. </b> "
 ### Mục tiêu tuần 3:
 
 * Ôn lại kiến thức cơ bản về AWS Cloud Computing.
-* Tìm hiểu các khái niệm cơ bản về Cloud Computing và cách AWS cung cấp các dịch vụ đám mây.
-* Làm quen với nền tảng AWS và các bước bắt đầu sử dụng AWS.
-* Tìm hiểu vai trò của Cloud Computing trong quá trình chuyển đổi số (Digital Transformation).
-* Hiểu các lợi ích chính của việc sử dụng dịch vụ Cloud.
-* Theo dõi các nguồn thông tin chính thức từ AWS để cập nhật các dịch vụ, tính năng và thông tin mới.
+* Xem video nội dung lý thuyết của module 02 trên youtube AWS Study Group.
+
 
 ### Các công việc đã làm trong tuần này:
 

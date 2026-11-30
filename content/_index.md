@@ -1,6 +1,6 @@
 ---
 title: "Internship Report"
-date: 2026-08-03
+date: 2026-07-06
 weight: 1
 chapter: false
 ---
@@ -8,30 +8,26 @@ chapter: false
     
 # Internship Report
 
-<!-- {{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}} -->
-
 ### Student Information:
-&emsp; **Full Name:** Nguyen Minh Nhat  
+&emsp; **Full Name:** Nguyen Van An  
 
-&emsp; **Phone Number:** 0966985404
+&emsp; **Phone Number:** 0773743697
 
-&emsp; **Email:** nhatnguyen01674@gmail.com     
+&emsp; **Email:** mrbin1234567890@gmail.com     
 
-&emsp; **University:** Dong Nai Technology University
+&emsp; **University:** Saigon University
 
 &emsp; **Major:** Information Technology
 
-&emsp; **Class:** 22DTH1
+&emsp; **Class:** DCT1224
 
 &emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
 
 &emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Internship Duration:** From 01/07/2026 to 31/12/2026
+&emsp; **Internship Duration:** From 12/10/2026 to 05/12/2026
 
-![Your profile picture](images/avatar.jpeg)
+![Your profile picture](images/vanan_avatar.jpg)
 
 ### Report Content
 

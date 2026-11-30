@@ -7,25 +7,25 @@ chapter: false
 
 # Báo cáo thực tập
 ### Thông tin sinh viên:
-&emsp; **Họ và tên:** Nguyễn Minh Nhật  
+&emsp; **Họ và tên:** Nguyễn Văn An 
 
-&emsp; **Số điện thoại:** 0966985404
+&emsp; **Số điện thoại:** 0773743697
 
-&emsp; **Email:** nhatnguyen01674@gmail.com
+&emsp; **Email:** mrbin1234567890@gmail.com
 
-&emsp; **Trường:** Đại học Công nghệ Đồng Nai
+&emsp; **Trường:** Đại học Sài Gòn
 
 &emsp; **Ngành:** Công nghệ thông tin
 
-&emsp; **Lớp:** 22DTH1
+&emsp; **Lớp:** DCT1224
 
 &emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Việt Nam
 
 &emsp; **Vị trí thực tập:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Thời gian thực tập:** Từ ngày 01/07/2025 đến ngày 31/12/2025
+&emsp; **Thời gian thực tập:** Từ ngày 12/10/2026  đến ngày 05/12/2026
 
-![Your profile picture](/fcj-workshop-nhat/images/avatar.jpeg)
+![Your profile picture](/fcj-workshop-nhat/images/vanan_avatar.jpg)
 
 
 
