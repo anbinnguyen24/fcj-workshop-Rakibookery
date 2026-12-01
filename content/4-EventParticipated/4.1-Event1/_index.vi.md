@@ -57,4 +57,4 @@ Phần tôi thấy hữu ích nhất là được ngồi nghe các chuyên gia t
 
 ![AWS Cloud and AI Day - Photo 1](/images/event1.jpg)
 
-![AWS Cloud and AI Day - Photo 2](/images/event1-2.jpg)
+![AWS Cloud and AI Day - Photo 2](/images/event12.jpg)
