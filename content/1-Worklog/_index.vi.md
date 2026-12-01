@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-Tôi là Nguyễn Minh Nhật. Kỳ thực tập của tôi trong chương trình AWS FCAJ Workforce có thời lượng 6 tháng. Tôi ghi lại công việc theo từng tuần.
+Em là Nguyễn Văn An. Kỳ thực tập của em trong chương trình AWS FCAJ Workforce có hơn thời lượng 2 tháng. Em ghi lại công việc theo từng tuần như sau:
 
 **Tuần 1:** [Công việc tuần 1](1.1-week1/)
 
