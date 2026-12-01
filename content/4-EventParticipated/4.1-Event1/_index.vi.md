@@ -55,6 +55,6 @@ Phần tôi thấy hữu ích nhất là được ngồi nghe các chuyên gia t
 
 ### Hình ảnh sự kiện
 
-![AWS Cloud and AI Day - Photo 1](/fcj-workshop-nhat/images/event1.jpg)
+![AWS Cloud and AI Day - Photo 1](/images/event1.jpg)
 
-![AWS Cloud and AI Day - Photo 2](/fcj-workshop-nhat/images/event12.jpg)
+![AWS Cloud and AI Day - Photo 2](/images/event1-2.jpg)
