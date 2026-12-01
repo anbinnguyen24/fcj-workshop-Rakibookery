@@ -1,9 +1,9 @@
 ---
-title: "Event 4"
+title: "Event 1"
 date: 2026-09-05
-weight: 4
+weight: 1
 chapter: false
-pre: " <b> 4.4. </b> "
+pre: " <b> 4.1. </b> "
 ---
 
 # Summary Report: "Prove It - Agentic Cloud Investigation Series - Day 01: GOVERN"
@@ -100,4 +100,4 @@ The most important lesson: in cloud operations with AI assistance, the most crit
 ![Prove It Day 01 - Photo 1](/images/event4.jpg)
 ![Prove It Day 01 - Photo 2](/images/event41.jpg)
 ![Prove It Day 01 - Photo 3](/images/event42.jpg)
-![Prove It Day 01 - Photo 4](/images/event43.jpgg)
+![Prove It Day 01 - Photo 4](/images/event43.jpg)

@@ -1,9 +1,9 @@
 ---
-title: "Sự kiện 5"
+title: "Sự kiện 2"
 date: 2026-09-12
-weight: 5
+weight: 2
 chapter: false
-pre: " <b> 4.5. </b> "
+pre: " <b> 4.2. </b> "
 ---
 
 # Bài Thu hoạch: "Prove It - Agentic Cloud Investigation Series - Day 02: INVESTIGATE"

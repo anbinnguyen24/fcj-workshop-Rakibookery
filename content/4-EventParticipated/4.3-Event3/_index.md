@@ -1,9 +1,9 @@
 ---
-title: "Event 6"
+title: "Event 3"
 date: 2026-09-19
-weight: 6
+weight: 3
 chapter: false
-pre: " <b> 4.6. </b> "
+pre: " <b> 4.3. </b> "
 ---
 
 # Summary Report: "Prove It - Agentic Cloud Investigation Series - Day 03: OPERATE (Prove It Arena)"

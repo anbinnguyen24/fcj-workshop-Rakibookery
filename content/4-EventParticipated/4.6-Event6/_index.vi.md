@@ -1,9 +1,9 @@
 ---
-title: "Sự kiện 3"
+title: "Sự kiện 6"
 date: 2026-10-31
-weight: 3
+weight: 6
 chapter: false
-pre: " <b> 4.3. </b> "
+pre: " <b> 4.6. </b> "
 ---
 
 # Bài thu hoạch: "First Cloud AI Journey Community Day"

@@ -1,9 +1,9 @@
 ---
-title: "Event 1"
+title: "Event 4"
 date: 2026-09-29
-weight: 1
+weight: 4
 chapter: false
-pre: " <b> 4.1. </b> "
+pre: " <b> 4.4. </b> "
 ---
 
 # Summary Report: "AWS Cloud and AI Day Hanoi"

@@ -1,9 +1,9 @@
 ---
-title: "Sự kiện 6"
+title: "Sự kiện 3"
 date: 2026-09-19
-weight: 6
+weight: 3
 chapter: false
-pre: " <b> 4.6. </b> "
+pre: " <b> 4.3. </b> "
 ---
 
 # Bài Thu hoạch: "Prove It - Agentic Cloud Investigation Series - Day 03: OPERATE (Prove It Arena)"

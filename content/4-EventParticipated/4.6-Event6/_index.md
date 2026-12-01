@@ -1,9 +1,9 @@
 ---
-title: "Event 3"
+title: "Event 6"
 date: 2026-10-31
-weight: 3
+weight: 6
 chapter: false
-pre: " <b> 4.3. </b> "
+pre: " <b> 4.6. </b> "
 ---
 
 # Summary Report: "First Cloud AI Journey Community Day"
