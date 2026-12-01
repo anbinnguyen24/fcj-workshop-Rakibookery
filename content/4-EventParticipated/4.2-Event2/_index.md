@@ -10,94 +10,47 @@ pre: " <b> 4.2. </b> "
 
 ### Event Objectives
 
-- Gain insights from **Dr. Werner Vogels, Vice President and CTO of Amazon.com**.
-- Explore important topics related to **innovation, cloud computing, artificial intelligence, and the future of technology**.
-- Learn from the experience of a technology leader who has worked on large-scale systems and technology innovation.
-- Develop a broader understanding of how technology may evolve in the coming years.
+- Listen directly to **Dr. Werner Vogels, Vice President and CTO of Amazon**.
+- Understand how a senior technology leader thinks about cloud, AI and the direction of the industry.
+- Broaden my perspective on what is actually changing in tech right now.
 
 ### Event Highlights
 
 #### Innovation and Technology
 
-- Explored the importance of **continuous innovation** in the technology industry.
-- Learned how technological innovation can create new opportunities and solve practical problems.
-- Gained insights into the relationship between technology, engineering, and business transformation.
+Dr. Vogels made the point that innovation is not about doing something completely new — it is about continuously improving what already exists. He talked about how Amazon builds a culture of internal experimentation where failure is treated as a normal part of the process. That was quite different from how I usually think about success in tech.
 
 #### Cloud Computing
 
-- Gained a broader perspective on the development and future of **cloud computing**.
-- Learned how cloud technologies enable organizations to build scalable and flexible systems.
-- Better understood the importance of reliability and scalability in modern technology systems.
+He talked about the early days of AWS when many people in the industry were skeptical that anyone would actually rent infrastructure over the internet. Looking back from that point to now, this part showed how important long-term vision is when building a technology product.
 
-#### Artificial Intelligence
+#### AI and the Future of Tech
 
-- Explored the growing impact of **Artificial Intelligence** on software development and business.
-- Learned how AI may change the way developers and technology professionals work.
-- Gained a broader perspective on the opportunities and challenges created by rapidly developing AI technologies.
+Dr. Vogels did not talk about AI in a hype-driven way. He focused on what AI is actually solving and where it still falls short. He also brought up the responsibility of people building AI systems, especially when those systems affect a large number of people.
 
 #### Engineering at Scale
 
-- Learned from Dr. Werner Vogels' experience with large-scale technology systems.
-- Gained insights into the importance of **scalability, reliability, simplicity, and customer focus**.
-- Understood that large-scale technology requires strong engineering principles and long-term thinking.
+This part was the most practical for me. He talked about building systems that handle millions of requests per second without going down, and how Amazon approaches reliability. Two words he kept coming back to were **simplicity** and **ownership** — keep systems simple, and each team takes full responsibility for what they build.
 
 ### Key Takeaways
 
-#### Technology Mindset
-
-- Technology should focus on solving meaningful problems and creating real value.
-- Innovation requires curiosity, experimentation, and continuous improvement.
-- Technology professionals need to keep learning because the industry changes rapidly.
-
-#### Engineering Perspective
-
-- Building systems at scale requires attention to **reliability, scalability, performance, and operational efficiency**.
-- Good engineering decisions should consider both current requirements and future growth.
-- Simplicity can be an important principle when dealing with complex systems.
-
-#### Future of Technology
-
-- AI will continue to play an important role in the development of modern technology.
-- Cloud computing provides an important foundation for technological innovation.
-- The combination of **Cloud, Data, and AI** will continue to influence software development and digital transformation.
+- Failing in an experiment is acceptable if something is learned from it. The important thing is to actually try.
+- Building reliable systems starts with keeping the architecture simple, not adding more layers.
+- AI is most useful when applied to the right problem, not because it is trending.
+- Ownership in engineering means understanding the system you build end to end, not just the part you were assigned.
 
 ### Applying to Work
 
-- Improve my understanding of AWS cloud architecture and services.
-- Apply scalable and reliable design principles to my software projects.
-- Continue exploring practical applications of AI technologies.
-- Develop a stronger understanding of how technical decisions can affect business outcomes.
-- Maintain a continuous-learning mindset throughout my career.
+- When working on tasks in the group project, pay more attention to understanding the full system flow instead of just my own part.
+- Test before concluding, especially when a bug has no obvious cause.
+- Apply the simplicity principle when designing: a simpler solution is usually more durable.
 
 ### Event Experience
 
-Attending the **Fireside Chat with Dr. Werner Vogels** was a particularly valuable experience because it provided an opportunity to listen directly to a highly influential technology leader.
+The fireside chat format was more relaxed than Event 1 — it was a back-and-forth conversation between a host and Dr. Vogels rather than a one-way presentation. That made the sharing feel more natural and produced more real stories.
 
-#### Learning from Dr. Werner Vogels
-
-- Gained valuable perspectives on **innovation, cloud computing, AI, and the future of technology**.
-- Learned from his experience with large-scale technology systems and engineering challenges.
-- Gained a broader understanding of how technology leaders approach long-term innovation.
-
-#### Broader Technology Perspective
-
-- The discussion helped me look beyond individual technologies and consider their broader impact on business and society.
-- I gained a stronger awareness of the relationship between **technology, engineering culture, and business transformation**.
-- The event encouraged me to think more deeply about how today's technologies may evolve in the future.
-
-#### Personal Development
-
-- The event motivated me to continue learning about AWS and cloud technologies.
-- It strengthened my interest in AI and data-related technologies.
-- I gained additional motivation to develop practical skills alongside theoretical knowledge.
-
-#### Lessons Learned
-
-- Continuous learning is essential in the technology industry.
-- Good technology begins with a clear understanding of the problem that needs to be solved.
-- Building reliable systems requires long-term thinking and strong engineering principles.
-- Innovation is not only about creating new technologies but also about using technology effectively to create meaningful impact.
+The moment I remember most was when Dr. Vogels talked about the early days of building AWS while facing widespread skepticism. After hearing that, I thought about how I tend to give up too quickly when things get difficult. That part had nothing to do with AWS directly, but it was what I took away the most from that afternoon.
 
 ### Some Event Photos
 
-![Fireside Chat with Dr. Werner Vogels - Hình 1](/fcj-workshop-nhat/images/event2.jpg)
+![Fireside Chat with Dr. Werner Vogels - Photo 1](/fcj-workshop-nhat/images/event2.jpg)

@@ -10,101 +10,64 @@ pre: " <b> 4.3. </b> "
 
 ### Event Objectives
 
-- Learn from speakers across different companies and from fellow interns in the First Cloud Journey program.
-- Explore practical topics in **AI-assisted software development, serverless architecture, asynchronous systems, cloud education, internships, and open source**.
-- Understand how to start learning AWS effectively and how to use AWS community resources.
-- Learn how to prepare for a career in cloud computing and connect with the community.
+- Learn from speakers coming from both businesses and fellow interns in the FCAJ program.
+- Explore practical topics around AI-assisted development, serverless architecture, async systems and open source.
+- Learn how to study AWS effectively through the experience of people who started just a few weeks earlier.
 
 ### Event Highlights
 
-#### Lessons from Building Software Factories
+#### Building a Software Factory with AI
 
-- Speaker: **Henry Đức Bùi, Head of Engineering at Cloudthinker**, with the talk *Listen, Learn and Form: Building Software Factory*.
-- Focused on applying AI across the whole **Software Development Lifecycle (SDLC)**, not on a specific product.
-- A team of about **5–6 people** completed nearly **3,000 merge requests in one month** (around 100 per day), most of them driven by AI, roughly **3x** the previous month.
-- Described three types of companies: startups hesitant to invest in AI, big tech with large token budgets but cautious about AI breaking systems, and companies that spend **200–400 USD per employee** on AI subscriptions.
-- When tokens are no longer a constraint, the question shifts from optimizing token usage to getting the most productivity from the team.
+**Henry Duc Bui, Head of Engineering at Cloudthinker**, shared his experience integrating AI across the full software development lifecycle. The number he gave was striking: a team of around 5–6 people completed nearly **3,000 merge requests in one month** — about 100 per day — roughly three times the previous month, with most of it done by AI.
 
-#### Education
-
-- A session from an educator's perspective on preparing the next generation of cloud talent.
-- Covered what students should prepare before entering the industry and how to narrow the gap between universities and businesses.
+He grouped companies into three categories: startups still hesitant to invest in AI, big tech firms cautious about AI breaking their systems, and companies spending around **$200–400 per employee** on AI subscriptions. His key point was that once token cost is no longer the bottleneck, the problem shifts from cost optimization to maximizing team output.
 
 #### AWS Lambda Web Functions
 
-- Covered native HTTP support and handling up to **128 concurrent requests**, which changes how serverless web applications can be designed.
-- Discussed removing adapter overhead and using active CPU billing for better cost efficiency.
-- Compared serverless with Docker on EC2/ECS through live performance tests.
+This session introduced Lambda's native HTTP support and **128-request concurrency**, which changes how serverless web applications are designed. There was a live performance comparison between Lambda and Docker on EC2/ECS, which was useful for understanding when to use each.
 
-#### Amazon SQS: Building Asynchronous Systems
+#### Amazon SQS and Async Systems
 
-- Explained why modern systems need asynchronous processing.
-- Showed how Amazon SQS helps decouple and scale an architecture.
-- Shared design patterns and practical tips for implementation.
+This session explained why modern systems need asynchronous processing and how SQS helps decouple components. It connected directly to what I had been studying in Week 7, so it was easy to follow.
 
-#### My AWS Internship Journey
+#### An Intern's AWS Journey — Tran Minh Tuan
 
-- Speaker: **Trần Minh Tuấn**, FPT University student and back-end developer, sharing a learning roadmap for AWS beginners after 1.5 months of his 3-month internship.
-- Introduced three resources: **AWS Study Group** (step-by-step labs in Vietnamese), **AWS Skill Builder** (courses, Cloud Practitioner with 13 modules, exam prep, Cloud Quest, Builder Labs) and **AWS Builder Center** (community, articles, hackathons, Student Builder groups).
-- Suggested roadmap: learn the fundamentals on Skill Builder, practice labs on Study Group, note errors, build a small project, then write an article for Builder Center.
-- Shared a lab habit: always **clean up resources**. One teammate used up a 200 USD credit and reached about 760 USD in a week by forgetting to clean up.
-- Explained student verification (about 3 days, no .edu email needed) and the badge system that unlocks credits and a certification exam voucher.
+This was the most practical session for me. **Tran Minh Tuan**, a student from FPT University, shared his AWS learning path after 1.5 months of a 3-month internship.
 
-#### Getting Started with Open Source
+Three resources he recommended:
+- **AWS Study Group**: step-by-step labs in Vietnamese, good for getting started.
+- **AWS Skill Builder**: Cloud Practitioner with 13 modules, Cloud Quest and Builder Labs.
+- **AWS Builder Center**: community, blog posts, hackathons and the Student Builder group.
 
-- Covered how to make a first open source contribution from scratch.
-- Discussed building a consistent contribution habit and staying motivated.
-- Talked about the impact of open source on skills and career growth.
+Suggested path: build a foundation on Skill Builder → practice labs → record errors → build a small project → write a post on Builder Center.
+
+The most important tip he gave: **always clean up resources after every lab**. Someone in his group forgot to clean up, used up $200 in credits and ran up a bill of around **$760 in one week**. After hearing that, I finally understood why every workshop ends with a cleanup section.
+
+#### Open Source
+
+The final session walked through making a first open source contribution from scratch and building a habit of contributing regularly. I had never thought about this before, so it opened up a direction I want to explore later.
 
 ### Key Takeaways
 
-#### Learning Mindset
-
-- Combine theory (Skill Builder), hands-on labs (Study Group) and community (Builder Center) instead of relying on only one.
-- Record errors and lessons from each lab, then turn them into small projects and articles.
-- Paid options are optional; the free content is enough to begin.
-
-#### Engineering Perspective
-
-- Asynchronous processing and serverless are important tools for building scalable systems.
-- Cost awareness matters: always clean up cloud resources after labs.
-- AI can greatly increase development throughput when it is built into the whole development process.
-
-#### Future of Technology
-
-- AI-assisted development is changing how small teams deliver software.
-- Companies are moving from limiting AI usage to using it at scale.
-- Cloud skills, community involvement and open source contributions all support career growth.
+- The AWS learning path does not need to be complicated: Skill Builder → labs → project → write about it.
+- Cleaning up resources after every lab is a mandatory habit, not optional.
+- AI increases productivity the most when integrated into the whole workflow, not just used for writing code.
+- SQS and Lambda are two services worth practicing more deeply after this event.
 
 ### Applying to Work
 
-- Follow the suggested roadmap: Skill Builder, then labs, then a small project and an article.
-- Always clean up AWS resources after labs to avoid unexpected costs.
-- Explore AWS Lambda and Amazon SQS in my own projects.
-- Try AI tools in more stages of my development workflow, not only for writing code.
-- Start contributing to open source and share what I learn on AWS Builder Center.
+- Follow the path Tuan suggested: practice labs, record errors, then write about it.
+- Clean up AWS resources after every practice session to stay in control of costs.
+- Look further into Lambda Web Functions for the group project.
+- Try using AI at more stages of the work process, not just when writing code.
 
 ### Event Experience
 
-Attending **First Cloud AI Journey Community Day** gave me a broad view of the cloud and AI community, from technical talks to practical advice from fellow interns.
+Community Day felt different from Event 1 and 2 because the speakers were not only industry professionals — some were interns just like me. That made the content feel closer to the problems I was actually dealing with.
 
-#### Learning from the Speakers
-
-- The software factory talk showed how far AI can change the productivity of a small team.
-- The technical sessions on Lambda and SQS gave practical ideas for designing serverless and asynchronous systems.
-
-#### Learning from Fellow Interns
-
-- Hearing from an intern who was only a few weeks ahead made the AWS learning path feel clear and achievable.
-- The tips on labs, cost control, student verification and badges are practical and easy to apply.
-
-#### Lessons Learned
-
-- Consistency matters more than intensity, whether it is learning AWS, writing articles or contributing to open source.
-- Controlling cost is part of working responsibly with the cloud.
-- Learning is faster when it is shared with a community.
+The session I found most valuable was Tuan's. When someone sharing is only a few weeks ahead of you, what they say is specific and immediately usable. The story about the $760 bill will probably stick with me longer than any AWS Cost Management lab.
 
 ### Some Event Photos
 
-![First Cloud AI Journey Community Day - Photo 1](images/fcaj_community.jpg)
-![First Cloud AI Journey Community Day - Photo 2](images/aws_builder.jpg)
+![First Cloud AI Journey Community Day - Photo 1](/fcj-workshop-nhat/images/fcaj_community.jpg)
+![First Cloud AI Journey Community Day - Photo 2](/fcj-workshop-nhat/images/aws_builder.jpg)

@@ -6,42 +6,42 @@ chapter: false
 pre: " <b> 7. </b> "
 ---
 
-### Overall evaluation
+### Overall Evaluation
 
-#### 1. Working environment
+#### 1. Working Environment
 
-Everyone at FCAJ is friendly and easy to talk to. When I ran into difficulty, the members were always ready to help, even outside working hours. The workspace is tidy and comfortable, so I could concentrate better. One thing I would like to see more of is a few social sessions or team bonding events, so people can get to know each other better.
+Everyone at FCAJ is friendly and easy to talk to. When I ran into difficulty, team members were always willing to help, even outside working hours. The workspace is tidy and comfortable, which made it easier to focus. One thing I would have liked more of is team bonding sessions — it would have helped people get to know each other better.
 
-#### 2. Support from mentors and the admin team
+#### 2. Support from Mentors and the Admin Team
 
-The mentors gave detailed guidance. When I didn't understand something, they explained it again until it was clear, and I was encouraged to ask questions. I appreciate that the mentors let me try things and work through problems myself instead of just handing me the answer. The admin team took care of procedures and documents so that I could work without obstacles.
+The mentors gave clear, detailed guidance. When something was not clear, they explained it again until it made sense, and questions were always welcome. What I appreciated most was that they let me try things and work through problems myself rather than just giving me the answer. The admin team handled procedures and documents, which kept things running smoothly.
 
-#### 3. How the work fits my field of study
+#### 3. Fit Between the Work and My Field of Study
 
-The work I was given was related to what I had learned at school, but it also included areas I had never touched. So I strengthened my foundation and learned practical skills at the same time.
+The tasks I was given overlapped with what I had studied, but also included areas I had never worked with before. That balance let me reinforce what I already knew while picking up genuinely new practical skills.
 
-#### 4. Opportunities to learn and build skills
+#### 4. Learning and Skill Development
 
-During the internship, I learned many new skills: using project management tools, working in a team, and communicating professionally in a company setting. The mentors also told me about a lot of their practical experience, and that helped me see more clearly which direction to take in my career.
+Over the internship I picked up skills I did not have before: using project management tools, working in a team, and communicating in a professional setting. The mentors also shared a lot from their own experience, which helped me see more clearly where I want to go in my career.
 
-#### 5. Culture and teamwork
+#### 5. Culture and Team Spirit
 
-Even though I was only an intern, I still felt I was part of the team. People respect one another and work seriously while still having fun. When a project was urgent, everyone made an effort together and supported each other, regardless of position. I think the company culture is very positive.
+Even as an intern, I felt like part of the team. People respected one another and took the work seriously without it feeling rigid. When something was urgent, everyone pitched in regardless of their role. The culture here is genuinely positive.
 
-#### 6. Policies and benefits for interns
+#### 6. Policies and Benefits for Interns
 
-Interns receive an allowance and flexible hours when needed. Being able to attend internal training sessions is also a big plus.
+There is an allowance and flexible hours when needed. Being able to attend internal training sessions was an extra benefit I did not expect and found very useful.
 
-### Personal reflections after the internship
+### Personal Reflections
 
-The program has a clear learning path, and the mentors supported me with real care. I also attended many sharing sessions by Cloud Engineers and Solution Architects working at companies. Those sessions gave students a lot of knowledge and experience to build on.
+The program has a clear learning structure, and the mentors supported me in a way that felt genuine. I also attended sharing sessions by Cloud Engineers and Solution Architects working in industry. Those sessions were some of the most valuable parts — hearing directly from people doing this work every day made the technical content much more grounded.
 
-After the FCAJ Bootcamp, I came away with both technical knowledge and soft skills: teamwork, managing progress, finding technical documents, presenting ideas, and solving problems. I feel more confident when I think about starting work after graduation.
+Coming out of the FCAJ Bootcamp, I have both technical knowledge and soft skills I did not have before: working in a team, managing progress, finding technical documentation, presenting ideas and working through problems. I feel more ready for the job market than I did before this internship.
 
-If a fellow student is interested in Cloud Computing, DevOps, or AI, I am ready to recommend the FCAJ Bootcamp, because its content is close to real practice, it is a quality learning environment, and it has an active, supportive community.
+For anyone interested in Cloud Computing, DevOps or AI, I would recommend the FCAJ Bootcamp without hesitation. The content is close to real practice, the learning environment is good quality, and the community behind it is genuinely supportive.
 
-I want to keep taking FCAJ's in-depth programs on AWS Solution Architecture and DevOps on AWS to improve my knowledge and skills. I also hope to work with the FCAJ community on academic activities and real projects.
+I want to continue with FCAJ's deeper programs on AWS Solution Architecture and DevOps on AWS. I also hope to stay involved with the community through academic activities and real projects going forward.
 
-I sincerely thank the mentors, the Team Admin, and the organizers of the First Cloud AI Journey Bootcamp for guiding, supporting, and staying with me throughout the internship. Thanks to this experience, I have improved my professional knowledge, working skills, and problem-solving mindset.
+I sincerely thank the mentors, the Admin Team and the organizers of the First Cloud AI Journey Bootcamp for the guidance and support throughout. This experience improved my technical knowledge, my working habits and my approach to solving problems.
 
-I would also like to thank Mr. Nguyen Gia Hung, Head of Solutions Architecture / SA Director at AWS Vietnam, in particular. He built and leads the FCAJ community, where I was able to learn, develop myself, and reach many new technologies. I have met him only once, but his guidance, practical experience, and support helped me see more clearly the areas where I need to improve. Because of that, I try every day to keep learning and improve myself.
+A particular thank you to **Mr. Nguyen Gia Hung, Head of Solutions Architecture / SA Director at AWS Vietnam**. He built and leads the FCAJ community — the environment where I learned, grew and reached technologies I would not have found on my own. I have only met him once, but his direction, practical experience and encouragement helped me see clearly where I still need to improve. That pushed me to keep working on myself every day.

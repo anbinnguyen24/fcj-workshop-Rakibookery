@@ -10,95 +10,47 @@ pre: " <b> 4.2. </b> "
 
 ### Mục tiêu của sự kiện
 
-- Tiếp cận những chia sẻ từ **Dr. Werner Vogels, Phó Chủ tịch kiêm Giám đốc Công nghệ của Amazon**.
-- Tìm hiểu về **đổi mới sáng tạo, điện toán đám mây, trí tuệ nhân tạo và tương lai của công nghệ**.
-- Học hỏi kinh nghiệm từ một nhà lãnh đạo công nghệ có nhiều kinh nghiệm trong việc phát triển các hệ thống quy mô lớn.
-- Mở rộng góc nhìn về xu hướng phát triển của công nghệ trong tương lai.
+- Lắng nghe chia sẻ trực tiếp từ **Dr. Werner Vogels, Phó Chủ tịch kiêm CTO của Amazon**.
+- Hiểu hơn về cách một người ở vị trí lãnh đạo công nghệ cấp cao nhìn nhận về cloud, AI và tương lai của ngành.
+- Mở rộng góc nhìn về những gì đang thay đổi trong ngành công nghệ hiện nay.
 
 ### Nội dung nổi bật
 
 #### Đổi mới và công nghệ
 
-- Tìm hiểu tầm quan trọng của **đổi mới liên tục** trong ngành công nghệ.
-- Hiểu cách đổi mới công nghệ có thể tạo ra những cơ hội mới và giải quyết các vấn đề thực tế.
-- Có thêm góc nhìn về mối liên hệ giữa công nghệ, kỹ thuật và chuyển đổi kinh doanh.
+Dr. Vogels nhấn mạnh rằng đổi mới không phải là làm điều gì đó hoàn toàn mới mà là liên tục cải thiện những thứ đã có. Ông kể về cách Amazon xây dựng văn hóa thử nghiệm nội bộ, nơi thất bại được coi là một phần bình thường của quá trình. Điều này khác khá nhiều với cách tôi thường nghĩ về "thành công" trong công nghệ.
 
 #### Điện toán đám mây
 
-- Có thêm góc nhìn về quá trình phát triển và tương lai của **điện toán đám mây**.
-- Tìm hiểu cách Cloud giúp doanh nghiệp xây dựng các hệ thống linh hoạt và có khả năng mở rộng.
-- Hiểu rõ hơn tầm quan trọng của tính ổn định và khả năng mở rộng trong các hệ thống hiện đại.
+Ông nói về giai đoạn đầu khi AWS ra đời và nhiều người trong ngành hoài nghi liệu có ai thực sự thuê hạ tầng qua internet hay không. Nhìn lại từ thời điểm đó đến bây giờ, phần chia sẻ này cho thấy tầm nhìn dài hạn quan trọng như thế nào khi xây dựng sản phẩm công nghệ.
 
-#### Trí tuệ nhân tạo
+#### AI và tương lai công nghệ
 
-- Tìm hiểu ảnh hưởng ngày càng lớn của **Artificial Intelligence** đối với phát triển phần mềm và doanh nghiệp.
-- Nhận thấy AI có thể thay đổi cách lập trình viên và các chuyên gia công nghệ làm việc.
-- Có thêm góc nhìn về cơ hội và thách thức do tốc độ phát triển nhanh của AI.
+Dr. Vogels không nói AI theo kiểu hype mà tập trung vào câu hỏi AI đang thực sự giải quyết được vấn đề gì và còn hạn chế ở đâu. Ông nhắc đến trách nhiệm của người xây dựng hệ thống AI, đặc biệt khi hệ thống đó ảnh hưởng đến nhiều người.
 
 #### Kỹ thuật ở quy mô lớn
 
-- Học hỏi từ kinh nghiệm của Dr. Werner Vogels trong việc phát triển và vận hành các hệ thống công nghệ quy mô lớn.
-- Hiểu vai trò của các yếu tố **khả năng mở rộng, độ tin cậy, tính đơn giản và tập trung vào khách hàng**.
-- Nhận thấy việc xây dựng hệ thống lớn đòi hỏi nền tảng kỹ thuật tốt và tư duy dài hạn.
+Phần này tôi thấy khá thực tế. Ông nói về việc xây dựng hệ thống phải chịu được hàng triệu request mỗi giây mà không sập, và cách Amazon tiếp cận vấn đề reliability. Hai từ ông nhắc đi nhắc lại là **simplicity** và **ownership**, nghĩa là giữ hệ thống đơn giản và mỗi team chịu trách nhiệm hoàn toàn với phần mình làm.
 
-### Những kiến thức rút ra
+### Những điều rút ra
 
-#### Tư duy công nghệ
-
-- Công nghệ cần hướng đến việc giải quyết các vấn đề có ý nghĩa và tạo ra giá trị thực tế.
-- Đổi mới đòi hỏi sự tò mò, thử nghiệm và tinh thần cải tiến liên tục.
-- Người làm công nghệ cần không ngừng học hỏi vì ngành công nghệ thay đổi rất nhanh.
-
-#### Góc nhìn kỹ thuật
-
-- Xây dựng hệ thống ở quy mô lớn cần quan tâm đến **độ tin cậy, khả năng mở rộng, hiệu năng và hiệu quả vận hành**.
-- Các quyết định kỹ thuật nên cân nhắc cả yêu cầu hiện tại và khả năng phát triển trong tương lai.
-- Tính đơn giản có thể là một nguyên tắc quan trọng khi xử lý các hệ thống phức tạp.
-
-#### Tương lai của công nghệ
-
-- AI sẽ tiếp tục đóng vai trò quan trọng trong sự phát triển của công nghệ hiện đại.
-- Cloud Computing là một nền tảng quan trọng để hỗ trợ đổi mới công nghệ.
-- Sự kết hợp giữa **Cloud, Data và AI** sẽ tiếp tục tác động mạnh đến phát triển phần mềm và chuyển đổi số.
+- Thất bại trong thử nghiệm là chấp nhận được nếu học được điều gì từ đó, quan trọng là phải thử.
+- Xây dựng hệ thống đáng tin cậy bắt đầu từ việc giữ kiến trúc đơn giản, không phải thêm nhiều thứ vào.
+- AI hữu ích nhất khi được áp dụng vào đúng bài toán, không phải dùng vì xu hướng.
+- Ownership trong kỹ thuật có nghĩa là hiểu hệ thống mình xây từ đầu đến cuối, không chỉ làm phần được giao.
 
 ### Áp dụng vào công việc
 
-- Củng cố kiến thức về kiến trúc và các dịch vụ AWS.
-- Áp dụng những nguyên tắc về khả năng mở rộng và độ tin cậy vào các dự án phần mềm.
-- Tiếp tục tìm hiểu những ứng dụng thực tế của AI.
-- Nâng cao khả năng đánh giá tác động của các quyết định kỹ thuật đến hoạt động kinh doanh.
-- Duy trì tinh thần học tập liên tục trong quá trình phát triển nghề nghiệp.
+- Khi làm task trong dự án nhóm, chú ý hơn đến việc hiểu toàn bộ luồng hệ thống thay vì chỉ tập trung vào phần của mình.
+- Thử nghiệm trước khi kết luận, đặc biệt khi gặp lỗi không rõ nguyên nhân.
+- Áp dụng nguyên tắc simplicity khi thiết kế: giải pháp đơn giản hơn thường bền hơn.
 
 ### Trải nghiệm tại sự kiện
 
-Tham dự **Fireside Chat with Dr. Werner Vogels** là một trải nghiệm đặc biệt vì tôi có cơ hội trực tiếp lắng nghe những chia sẻ từ một trong những nhà lãnh đạo công nghệ có ảnh hưởng lớn trong ngành.
+Fireside chat có format khá thoải mái, không phải bài thuyết trình một chiều mà là hỏi đáp giữa người dẫn chương trình và Dr. Vogels. Nhờ vậy phần chia sẻ tự nhiên hơn và có nhiều câu chuyện thực tế hơn so với Event 1.
 
-#### Học hỏi từ Dr. Werner Vogels
-
-- Tiếp nhận nhiều góc nhìn về **đổi mới, Cloud Computing, AI và tương lai công nghệ**.
-- Học hỏi từ kinh nghiệm xây dựng và vận hành các hệ thống công nghệ quy mô lớn.
-- Có thêm góc nhìn về cách các nhà lãnh đạo công nghệ suy nghĩ về đổi mới trong dài hạn.
-
-#### Mở rộng góc nhìn công nghệ
-
-- Buổi trao đổi giúp tôi nhìn công nghệ ở góc độ rộng hơn thay vì chỉ tập trung vào từng công nghệ riêng lẻ.
-- Hiểu rõ hơn mối quan hệ giữa **công nghệ, văn hóa kỹ thuật và chuyển đổi kinh doanh**.
-- Có thêm động lực để suy nghĩ về sự phát triển của những công nghệ đang được sử dụng hiện nay.
-
-#### Phát triển bản thân
-
-- Có thêm động lực để tiếp tục học tập về AWS và Cloud Computing.
-- Củng cố sự quan tâm đối với AI và các công nghệ liên quan đến dữ liệu.
-- Nhận thấy tầm quan trọng của việc kết hợp kiến thức lý thuyết với kỹ năng thực hành.
-
-#### Bài học kinh nghiệm
-
-- Học tập liên tục là yêu cầu cần thiết đối với người làm công nghệ.
-- Một giải pháp tốt cần bắt đầu từ việc hiểu rõ vấn đề cần giải quyết.
-- Xây dựng hệ thống đáng tin cậy đòi hỏi tư duy dài hạn và nền tảng kỹ thuật vững chắc.
-- Đổi mới không chỉ là tạo ra công nghệ mới mà còn là cách sử dụng công nghệ để tạo ra giá trị thực tế.
+Điều tôi nhớ nhất là lúc Dr. Vogels nói về giai đoạn đầu xây dựng AWS và cả team bị hoài nghi. Nghe xong tôi nghĩ đến việc mình hay bỏ cuộc quá sớm khi gặp khó. Phần đó không liên quan gì đến AWS nhưng lại là điều tôi mang về nhiều nhất từ buổi hôm đó.
 
 ### Hình ảnh sự kiện
-
 
 ![Fireside Chat with Dr. Werner Vogels - Hình 1](/fcj-workshop-nhat/images/event2.jpg)
