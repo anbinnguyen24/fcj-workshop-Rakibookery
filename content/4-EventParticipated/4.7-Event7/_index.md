@@ -49,5 +49,6 @@ Beyond the sessions and Q&A, the event was a good reminder that career developme
 
 ### Some Event Photos
 
-![AWS Student Community Day Vietnam 2026 - Photo 1](/fcj-workshop-nhat/images/aws_scd_vn_2026_1.jpg)
-![AWS Student Community Day Vietnam 2026 - Photo 2](/fcj-workshop-nhat/images/aws_scd_vn_2026_2.jpg)
+![AWS Student Community Day Vietnam 2026 - Photo 1](/images/event7.jpg)
+![AWS Student Community Day Vietnam 2026 - Photo 2](/images/event71.jpg)
+![AWS Student Community Day Vietnam 2026 - Photo 3](/images/event72.jpg)

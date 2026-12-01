@@ -76,5 +76,6 @@ Buổi thực hành **Prove It - Day 02: INVESTIGATE** mang lại trải nghiệ
 
 ### Hình ảnh sự kiện
 
-![Prove It Day 02 - Photo 1](/fcj-workshop-nhat/images/prove_it_day02_1.jpg)
-![Prove It Day 02 - Photo 2](/fcj-workshop-nhat/images/prove_it_day02_2.jpg)
+![Prove It Day 02 - Photo 1](/images/event5.jpg)
+![Prove It Day 02 - Photo 2](/images/event51.jpg)
+![Prove It Day 02 - Photo 3](/images/event52.jpg)

@@ -51,6 +51,6 @@ The fireside chat format was more relaxed than Event 1 — it was a back-and-for
 
 The moment I remember most was when Dr. Vogels talked about the early days of building AWS while facing widespread skepticism. After hearing that, I thought about how I tend to give up too quickly when things get difficult. That part had nothing to do with AWS directly, but it was what I took away the most from that afternoon.
 
-### Some Event Photos
+<!-- ### Some Event Photos
 
-![Fireside Chat with Dr. Werner Vogels - Photo 1](/fcj-workshop-nhat/images/event2.jpg)
+![Fireside Chat with Dr. Werner Vogels - Photo 1](/fcj-workshop-nhat/images/event2.jpg) -->

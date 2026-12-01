@@ -69,5 +69,5 @@ The session I found most valuable was Tuan's. When someone sharing is only a few
 
 ### Some Event Photos
 
-![First Cloud AI Journey Community Day - Photo 1](/fcj-workshop-nhat/images/fcaj_community.jpg)
-![First Cloud AI Journey Community Day - Photo 2](/fcj-workshop-nhat/images/aws_builder.jpg)
+![First Cloud AI Journey Community Day - Photo 1](/images/fcaj_community.jpg)
+![First Cloud AI Journey Community Day - Photo 2](/images/aws_builder.jpg)

@@ -98,5 +98,7 @@ Buổi thực hành **Prove It - Day 01: GOVERN** tại văn phòng AWS (Bitexco
 
 ### Một số hình ảnh sự kiện
 
-![Prove It Day 01 - Photo 1](/fcj-workshop-nhat/images/prove_it_day01_1.jpg)
-![Prove It Day 01 - Photo 2](/fcj-workshop-nhat/images/prove_it_day01_2.jpg)
+![Prove It Day 01 - Photo 1](/images/event4.jpg)
+![Prove It Day 01 - Photo 2](/images/event41.jpg)
+![Prove It Day 01 - Photo 3](/images/event42.jpg)
+![Prove It Day 01 - Photo 4](/images/event43.jpgg)

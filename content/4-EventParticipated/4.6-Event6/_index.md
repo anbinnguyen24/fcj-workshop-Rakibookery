@@ -77,5 +77,7 @@ Completing all three days produced three portfolio artifacts: an *Agentic Cloud 
 
 ### Some Event Photos
 
-![Prove It Day 03 Arena - Photo 1](/fcj-workshop-nhat/images/prove_it_day03_1.jpg)
-![Prove It Day 03 Arena - Photo 2](/fcj-workshop-nhat/images/prove_it_day03_2.jpg)
+![Prove It Day 03 Arena - Photo 1](/images/event6.jpg)
+![Prove It Day 03 Arena - Photo 2](/images/event61.jpg)
+![Prove It Day 03 Arena - Photo 3](/images/event62.jpg)
+![Prove It Day 03 Arena - Photo 4](/images/event63.jpg)

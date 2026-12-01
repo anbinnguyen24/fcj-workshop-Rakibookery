@@ -48,5 +48,6 @@ Tham dự **AWS Student Community Day Vietnam 2026** tại văn phòng AWS (Bite
 
 ### Hình ảnh sự kiện
 
-![AWS Student Community Day Vietnam 2026 - Photo 1](/fcj-workshop-nhat/images/aws_scd_vn_2026_1.jpg)
-![AWS Student Community Day Vietnam 2026 - Photo 2](/fcj-workshop-nhat/images/aws_scd_vn_2026_2.jpg)
+![AWS Student Community Day Vietnam 2026 - Photo 1](/images/event7.jpg)
+![AWS Student Community Day Vietnam 2026 - Photo 2](/images/event71.jpg)
+![AWS Student Community Day Vietnam 2026 - Photo 3](/images/event72.jpg)

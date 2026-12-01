@@ -97,5 +97,7 @@ The most important lesson: in cloud operations with AI assistance, the most crit
 
 ### Some Event Photos
 
-![Prove It Day 01 - Photo 1](/fcj-workshop-nhat/images/prove_it_day01_1.jpg)
-![Prove It Day 01 - Photo 2](/fcj-workshop-nhat/images/prove_it_day01_2.jpg)
+![Prove It Day 01 - Photo 1](/images/event4.jpg)
+![Prove It Day 01 - Photo 2](/images/event41.jpg)
+![Prove It Day 01 - Photo 3](/images/event42.jpg)
+![Prove It Day 01 - Photo 4](/images/event43.jpgg)

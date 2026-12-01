@@ -75,5 +75,7 @@ pre: " <b> 4.6. </b> "
 
 ### Hình ảnh sự kiện
 
-![Prove It Day 03 Arena - Photo 1](/fcj-workshop-nhat/images/prove_it_day03_1.jpg)
-![Prove It Day 03 Arena - Photo 2](/fcj-workshop-nhat/images/prove_it_day03_2.jpg)
+![Prove It Day 03 Arena - Photo 1](/images/event6.jpg)
+![Prove It Day 03 Arena - Photo 2](/images/event61.jpg)
+![Prove It Day 03 Arena - Photo 3](/images/event62.jpg)
+![Prove It Day 03 Arena - Photo 4](/images/event63.jpg)

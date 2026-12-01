@@ -48,7 +48,7 @@ pre: " <b> 4. </b> "
 
 &emsp;**Thời gian:**
 
-&emsp;**Địa điểm:**
+&emsp;**Địa điểm:** Tầng 26, Tòa nhà Bitexco, 02 Hải Triều, Phường Sài Gòn, TP. Hồ Chí Minh
 
 &emsp;**Vai trò:** Người tham dự
 
@@ -59,7 +59,7 @@ pre: " <b> 4. </b> "
 
 &emsp;**Thời gian:**
 
-&emsp;**Địa điểm:**
+&emsp;**Địa điểm:** Tầng 26, Tòa nhà Bitexco, 02 Hải Triều, Phường Sài Gòn, TP. Hồ Chí Minh
 
 &emsp;**Vai trò:** Người tham dự
 
@@ -70,7 +70,7 @@ pre: " <b> 4. </b> "
 
 &emsp;**Thời gian:**
 
-&emsp;**Địa điểm:**
+&emsp;**Địa điểm:** Tầng 26, Tòa nhà Bitexco, 02 Hải Triều, Phường Sài Gòn, TP. Hồ Chí Minh
 
 &emsp;**Vai trò:** Người tham dự
 
@@ -81,6 +81,6 @@ pre: " <b> 4. </b> "
 
 &emsp;**Thời gian:**
 
-&emsp;**Địa điểm:**
+&emsp;**Địa điểm:** Tầng 26, Tòa nhà Bitexco, 02 Hải Triều, Phường Sài Gòn, TP. Hồ Chí Minh
 
 &emsp;**Vai trò:** Người tham dự

@@ -51,6 +51,6 @@ Fireside chat có format khá thoải mái, không phải bài thuyết trình m
 
 Điều tôi nhớ nhất là lúc Dr. Vogels nói về giai đoạn đầu xây dựng AWS và cả team bị hoài nghi. Nghe xong tôi nghĩ đến việc mình hay bỏ cuộc quá sớm khi gặp khó. Phần đó không liên quan gì đến AWS nhưng lại là điều tôi mang về nhiều nhất từ buổi hôm đó.
 
-### Hình ảnh sự kiện
+<!-- ### Hình ảnh sự kiện
 
-![Fireside Chat with Dr. Werner Vogels - Hình 1](/fcj-workshop-nhat/images/event2.jpg)
+![Fireside Chat with Dr. Werner Vogels - Hình 1](/fcj-workshop-nhat/images/event2.jpg) -->
