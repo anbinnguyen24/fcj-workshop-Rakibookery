@@ -41,12 +41,11 @@ Access the project's GitHub repository and review the workflow file:
 
 ### Pipeline Job Details
 
-The pipeline consists of 6 main stages (Jobs):
+The pipeline consists of 5 main stages (Jobs):
 
 #### Job 1: `lint` — PHP Lint & Static Analysis
 | Item | Details |
 | :--- | :--- |
-| **Trigger** | Any Push/PR with changes to `src/**`, `Dockerfile`, `composer.json`, `tests/**`, `e2e/**` |
 | **Runner** | `ubuntu-latest` |
 | **Environment** | PHP 8.2 with Composer v2, extensions: `curl`, `pdo_mysql`, `mbstring`, `xml`, `zip` |
 | **Syntax Check** | `php -l` — scans all `.php` files in `src/`; syntax errors will block the pipeline |
@@ -61,25 +60,14 @@ The pipeline consists of 6 main stages (Jobs):
 | **Depends On** | Requires Job `lint` to pass |
 | **Runner** | `ubuntu-latest` |
 | **Environment** | PHP 8.2 with `pcntl` extension, `APP_ENV=testing` |
-| **Testing** | `vendor/bin/phpunit --colors=always --testdox` (skipped if PHPUnit is not installed) |
+| **Testing** | `vendor/bin/phpunit --colors=always --testdox` — **fails the pipeline** if PHPUnit is missing or no test files are found under `tests/` |
 | **Caching** | Composer cache keyed by hash of `composer.lock` |
 
 
-#### Job 3: `e2e-tests` — Playwright E2E Tests
+#### Job 3: `build-and-push` — Build & Push Docker Image to ECR
 | Item | Details |
 | :--- | :--- |
-| **Depends On** | Requires Job `test` to pass |
-| **Runner** | `ubuntu-latest` |
-| **Environment** | PHP 8.2 + Node.js 22, Playwright Chromium headless |
-| **App Server** | PHP built-in server running at `127.0.0.1:8080` pointing to `src/public/` |
-| **Scope** | Runs critical path tests from the `e2e/` directory with `BASE_URL=http://127.0.0.1:8080` |
-| **Artifact** | Playwright report retained for 7 days on GitHub Actions |
-
-
-#### Job 4: `build-and-push` — Build & Push Docker Image to ECR
-| Item | Details |
-| :--- | :--- |
-| **Depends On** | Requires all three Jobs `lint`, `test`, and `e2e-tests` to pass |
+| **Depends On** | Requires both Jobs `lint` and `test` to pass |
 | **Condition** | Only triggered on a direct push to the `main` branch |
 | **AWS Auth** | Uses OIDC to assume role via `secrets.AWS_ROLE_ARN` |
 | **Image Tags** | Tags both `latest` and `sha-<7_char_commit>` simultaneously |
@@ -87,23 +75,23 @@ The pipeline consists of 6 main stages (Jobs):
 | **Output** | Exports `image` (full URI with SHA tag) for the next Job to consume |
 
 
-#### Job 5: `deploy` — Deploy to Amazon ECS
+#### Job 4: `deploy` — Deploy to Amazon ECS
 | Item | Details |
 | :--- | :--- |
 | **Depends On** | Requires Job `build-and-push` to succeed |
 | **Condition** | Only triggered on a push to the `main` branch |
 | **Environment** | `production` with `url` pointing to `APP_URL` (ALB endpoint) |
 | **Strategy** | Render new Task Definition → Rolling Update on ECS Service, waits for stability (`wait-for-service-stability: true`) |
-| **AWS Auth** | OIDC Assume Role (same as Job 4) |
+| **AWS Auth** | OIDC Assume Role (same as Job 3) |
 
 
-#### Job 6: `smoke-tests` — Post-Deploy Smoke Tests
+#### Job 5: `smoke-tests` — Post-Deploy Smoke Tests
 | Item | Details |
 | :--- | :--- |
 | **Depends On** | Requires Job `deploy` to complete |
 | **Condition** | Only runs on a push to the `main` branch |
-| **Warm-up** | Waits 20 seconds for the service to stabilize before checking |
-| **Health Check** | Checks the following pages: `/`, `/books`, `/login`, `/cart`, `/about` |
+| **Step 1** | Checks homepage (`/`) with a 15-second timeout — fails if HTTP ≥ 500 or = 000 |
+| **Step 2** | Checks each page in sequence: `/`, `/books`, `/login`, `/cart`, `/about` with a 10-second timeout per page — fails if any page returns HTTP ≥ 500 or = 000 (note: `/` is rechecked here as part of the full endpoint sweep) |
 | **Pass Criteria** | HTTP status code < 500 and not `000` (i.e., no timeout) |
 
 ---
@@ -112,11 +100,11 @@ The pipeline consists of 6 main stages (Jobs):
 
 | Event | Branches | Jobs Executed |
 | :--- | :--- | :--- |
-| **Push** | `main` | All 6 jobs: `lint` → `test` → `e2e-tests` → `build-and-push` → `deploy` → `smoke-tests` |
-| **Push** | `develop`, `feature/**` | Test jobs only: `lint`, `test`, `e2e-tests` |
-| **Pull Request** | targeting `main` | Test jobs only: `lint`, `test`, `e2e-tests` |
+| **Push** | `main` | All 5 jobs: `lint` → `test` → `build-and-push` → `deploy` → `smoke-tests` |
+| **Push** | `develop`, `feature/**` | Test jobs only: `lint`, `test` |
+| **Pull Request** | targeting `main` | Test jobs only: `lint`, `test` (watches `src/**`, `tests/**` only) |
 
-> **Note:** The pipeline only triggers when changes are made to: `src/**`, `docker/**`, `Dockerfile`, `composer.json`, `composer.lock`, `tests/**`, `e2e/**`, `.github/workflows/deploy.yml`.
+> **Note:** The pipeline only triggers when changes are made to: `src/**`, `tests/**`, `Dockerfile`, `composer.json`, `composer.lock`, `.github/workflows/deploy.yml`.
 
 ---
 
