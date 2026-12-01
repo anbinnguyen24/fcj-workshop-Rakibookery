@@ -1,103 +1,60 @@
 ---
-title: "Event 4"
-date: 2026-09-05
-weight: 4
+title: "Event 1"
+date: 2026-09-29
+weight: 1
 chapter: false
-pre: " <b> 4.4. </b> "
+pre: " <b> 4.1. </b> "
 ---
 
-# Summary Report: "Prove It - Agentic Cloud Investigation Series - Day 01: GOVERN"
+# Summary Report: "AWS Cloud and AI Day Hanoi"
 
 ### Event Objectives
 
-- Understand the difference between running an AI Agent on source code versus on real Cloud infrastructure.
-- Learn the 5 core principles of AI Agent control: setting operational boundaries, IAM-layer permissions, Approvals and Evidence standardization.
-- Practice connecting a **read-only AI Agent** to a real AWS account through CloudThinker, survey the system for optimization opportunities (cost, security, reliability, performance) and label each finding with an appropriate confidence level.
-- Complete an **Agentic Cloud Review** optimization report following security standards (redacting sensitive information) and backing every conclusion with raw output.
+- Explore practical topics around cloud computing, AI, data and modern application development.
+- Hear from AWS experts and the local cloud community.
+- Understand how businesses are applying AWS to real problems.
 
 ### Event Highlights
 
-#### Event Overview & Lab Rules (CloudThinker × FCAJ)
+#### Cloud and AI
 
-- **Organization:** Co-hosted by **CloudThinker** and **First Cloud AI Journey (FCAJ)** at the AWS Office (26th Floor, Bitexco Financial Tower, Ho Chi Minh City), led by **Huynh Hoang Long** and **Nguyen Anh Thu**.
-- **150-minute structure:** **35 min Learn** (foundational theory) → **95 min Practice** (group work + 10-min break) → **20 min Share** (presentations and critique).
-- **Rules of the room:**
-  - **Strictly read-only:** Connect the AWS account (preferably a staging/sandbox environment) using a read-only IAM Role (`ReadOnlyAccess`) and disable the **Allow writes** switch on CloudThinker.
-  - **Credential and data security:** Account owners connect on their own screen and do not share credentials. Account ID, ARN, endpoints, hostnames and customer data must be redacted before submitting or presenting any report.
-  - **Humans make decisions:** *The agent recommends. People decide.* No changes are made to infrastructure during the lab.
+Most of the content focused on the intersection of cloud and AI. Speakers covered how AWS infrastructure supports AI workloads, from model training to inference deployment. The main takeaway was that cloud is not just storage — it is the foundation that makes AI work at real scale.
 
-#### 5 Core Principles from the Learn Section (35 minutes)
+#### Data and Analytics
 
-1. **An Agent is a combination of Model and Environment:**
-   - Agents operate in a loop: *act → observe result → act again → check → stop*.
-   - The **Model** decides which tool to call, what input to pass and when to finish. But the **Environment** determines which tools exist, what permissions apply and whether an action can be undone.
+Several sessions focused on how data is collected, processed and used to make decisions. This helped me understand why data pipelines and data quality matter before even thinking about AI.
 
-2. **Cloud has no single workspace boundary:**
-   - Unlike a code folder on a personal machine, Cloud spans multiple accounts, regions and roles. If the Agent does not report on a resource, it does not mean that resource does not exist — the current IAM Role may simply not have visibility into it.
-   - On CloudThinker, the boundary sits in two layers outside the Agent: the **AWS IAM Role** (controls which API calls are allowed) and **Approvals** (controls which actions require human sign-off).
+#### Modern Applications
 
-3. **Auto-approve needs a clearly defined objective:**
-   - When someone is actively prompting, an AI reviewer has context to block dangerous actions. But when the system runs automatically (such as a 3 AM alert), operational intent must be documented through: **Runbook** (what to do), **Boundary** (how far to go), **Permission** (what is allowed), **Human approval** (who signs off on irreversible steps) and **Audit log** (what happened).
+Speakers talked about containers, serverless and microservices as common choices when building on AWS. This connected directly to what I was studying in the internship program at the time.
 
-4. **A single tool call passes through multiple control layers:**
-   - The flow goes through 5 layers: **Agent** (proposes action) → **Sandbox** (protects the local machine only, not Cloud) → **Permission mode / Approvals** (rules and Manual/Auto mode) → **IAM Role** (the layer that actually protects the AWS account) → **Resource** (executes the command).
+#### Generative AI and Agentic AI
 
-5. **Every Cloud finding needs Source, Scope, Time and an Evidence label:**
-   - Each finding must answer 3 questions: **Source** (which command was called, with raw output attached), **Scope** (which account, region and role) and **Time** (when the check was performed).
-   - Label each finding using one of 4 categories:
-     - **Verified** (*Strong evidence*): Directly proven by raw output → Actionable.
-     - **Inferred** (*Probable*): Logical inference from a verified data point → Needs re-checking before use.
-     - **Assumed** (*Possible*): No supporting data yet → Must be verified or discarded.
-     - **Blocked**: IAM Role was denied access and the check could not be performed → Record in the report as a valid result.
-
-#### Practice Workflow & Report Structure (95 minutes)
-
-- **Group practice timeline:**
-  - **T+0 (10 min):** Create a shared workspace, invite members, write a Bounded task (clear question, tool limits, explicit stop condition).
-  - **T+10 (10 min):** Run a script in AWS CloudShell to create a `ReadOnlyAccess` IAM Role, paste the Role ARN into CloudThinker, disable **Allow writes** and verify the connection.
-  - **T+20 (25 min):** Use the Agent to collect raw output across 4 dimensions: *Cost, Security, Reliability, Performance*. Always ask the Agent to specify the resource, region, API call and any denied access.
-  - **T+45 (10 min):** Break (keep the chat session open to preserve the audit trail).
-  - **T+55 (40 min):** Cross-check raw output against each Agent tool call, label each finding and complete the group report.
-- **3 required sections of the Agentic Cloud Review:**
-  - **01. What we looked at:** Scope of the account scanned, regions covered, IAM role used and a list of services/data that were **Blocked** (e.g. Cost Explorer not enabled).
-  - **02. What we would fix:** Findings ranked by impact, each with Source, Scope, Time and a label (*Verified / Inferred / Assumed / Blocked*).
-  - **03. What needs a person:** Changes requiring human approval (with the owner identified) and findings that were actively dropped with the reason explained.
-
-#### Share & Review Session (20 minutes)
-
-- Selected groups (especially those who ran against their own AWS account) presented for **5 minutes** directly from their report and raw output — no slides: **2 min** for scope and the most important finding, **2 min** for evidence and dropped items, **1 min** for items requiring approval.
-- The room evaluated the strength of evidence together using 4 decision states: **Observe** (keep monitoring), **Recommend** (suggest to the system owner), **Request approval** (ready to deploy, waiting for sign-off) and **Stop** (drop due to insufficient evidence).
+This was the part I paid the most attention to. Speakers discussed Amazon Bedrock and how businesses are integrating Generative AI into their products. The concept of Agentic AI — where AI can carry out multiple steps in a workflow on its own — was something I heard for the first time here.
 
 ### Key Takeaways
 
-#### Working with AI Agents
-
-- **The weakest link determines confidence level:** A long reasoning chain from the AI only needs one unverified intermediate step for the whole conclusion to stay at *Inferred*. Saying "not enough evidence" or actively discarding an unsupported assumption is a good outcome — better than keeping a poorly grounded finding.
-- **Agent silence does not mean safety:** If the Agent does not flag an issue in a service, check immediately whether the IAM Role was Blocked there before concluding the system is clean.
-
-#### Technical Perspective
-
-- **Separate the protection layers:** A local sandbox cannot protect Cloud infrastructure. The real safeguard is the **Least Privilege IAM Role** combined with **Approvals**.
-- **Audit trail:** Storing the raw API call input and output with timestamps is essential for cross-checking AI results.
+- Cloud and AI are closely connected. Learning AI without understanding the infrastructure underneath it does not make sense.
+- Good data is a prerequisite before AI can do anything useful.
+- Serverless and containers are not alternatives to each other — each fits a different kind of problem.
+- Amazon Bedrock is worth exploring further after this event.
 
 ### Applying to Work
 
-- Define a Bounded task (clear goal, tool constraints, explicit stop) every time an AI Agent is used to review AWS or Kubernetes infrastructure.
-- Always configure a **read-only IAM Role** and disable writes during investigation and diagnosis phases; only enable execution permissions when a human approval process is in place.
-- Apply the 4-label system (**Verified, Inferred, Assumed, Blocked**) and the Source/Scope/Time triplet to bug analysis reports, security audits and cost optimization work.
-- Prepare knowledge of Kubernetes and Root Cause Analysis methodology for the next session: **Day 02 – INVESTIGATE**.
+- Look into Amazon Bedrock and how it integrates with other AWS services.
+- Pay more attention to the data layer when designing systems, not just the application layer.
+- Apply serverless thinking to the group project where it fits.
 
 ### Event Experience
 
-**Prove It - Day 01: GOVERN** at the AWS office (Bitexco Financial Tower) gave a hands-on and disciplined look at what it actually takes to bring an AI Agent into real Cloud infrastructure.
+This was my first time attending a large-scale tech event. The venue on the 26th floor of Bitexco Tower was well-organized. I arrived early and had time to walk around the exhibition area before the main sessions started.
 
-The lab design — using a real AWS account — made the difference between chatting with an LLM and controlling an Agent that can make real API calls immediately visible. The process of verifying each line of the Agent's response against raw output completely removed the temptation to blindly trust the AI's confidence.
+The most useful part was listening to practitioners talk about real problems they were solving, not textbook theory. Some concepts I had read about only clicked when I heard someone in the industry explain them in a specific context.
 
-The most important lesson: in cloud operations with AI assistance, the most critical engineering skill is **setting up safety guardrails before granting permissions** and **backing every decision with traceable evidence**.
+One thing I did not do well was talking to people around me. Next time I attend something similar, I want to prepare a few questions in advance so I can actually have conversations with speakers or other attendees.
 
 ### Some Event Photos
 
-![Prove It Day 01 - Photo 1](/images/event4.jpg)
-![Prove It Day 01 - Photo 2](/images/event41.jpg)
-![Prove It Day 01 - Photo 3](/images/event42.jpg)
-![Prove It Day 01 - Photo 4](/images/event43.jpgg)
+![AWS Cloud and AI Day - Photo 1](images/event1.jpg)
+
+![AWS Cloud and AI Day - Photo 2](images/event12.jpg)
