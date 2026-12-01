@@ -22,7 +22,7 @@ pre: " <b> 1.8. </b> "
 ### Kết quả đạt được tuần 8:
 
 &emsp;◉ Thứ 2:
-<br>&emsp;&emsp;○ Hoàn thành việc viết sworkshop cá nhân.
+<br>&emsp;&emsp;○ Hoàn thành việc viết workshop cá nhân.
 
 &emsp;◉ Thứ3:
 <br>&emsp;&emsp;○ Hoàn thành quay video demo hệ thống Rakibookery.

@@ -22,15 +22,15 @@ Phần lớn nội dung xoay quanh sự giao thoa giữa cloud và AI. Các di�
 
 #### Dữ liệu và phân tích
 
-Một vài phiên tập trung vào việc dữ liệu được thu thập, xử lý và dùng để ra quyết định như thế nào. Phần này giúp tôi hiểu rõ hơn tại sao data pipeline và data quality lại quan trọng trước khi nghĩ đến AI.
+Một vài phiên tập trung vào việc dữ liệu được thu thập, xử lý và dùng để ra quyết định như thế nào. Phần này giúp em hiểu rõ hơn tại sao data pipeline và data quality lại quan trọng trước khi nghĩ đến AI.
 
 #### Ứng dụng hiện đại
 
-Các diễn giả đề cập đến container, serverless và kiến trúc microservices như những lựa chọn phổ biến khi xây dựng ứng dụng trên AWS. Phần này liên quan trực tiếp đến những gì tôi đang học trong chương trình thực tập.
+Các diễn giả đề cập đến container, serverless và kiến trúc microservices như những lựa chọn phổ biến khi xây dựng ứng dụng trên AWS. Phần này liên quan trực tiếp đến những gì em đang học trong chương trình thực tập.
 
 #### Generative AI và Agentic AI
 
-Đây là phần tôi chú ý nhất. Các diễn giả nói về Amazon Bedrock và cách doanh nghiệp đang tích hợp Generative AI vào sản phẩm. Khái niệm Agentic AI, nơi AI có thể tự thực hiện nhiều bước trong một quy trình, là điều tôi lần đầu nghe được ở đây.
+Đây là phần em chú ý nhất. Các diễn giả nói về Amazon Bedrock và cách doanh nghiệp đang tích hợp Generative AI vào sản phẩm. Khái niệm Agentic AI, nơi AI có thể tự thực hiện nhiều bước trong một quy trình, là điều em lần đầu nghe được ở đây.
 
 ### Những điều rút ra
 
@@ -47,11 +47,11 @@ Các diễn giả đề cập đến container, serverless và kiến trúc micr
 
 ### Trải nghiệm tại sự kiện
 
-Đây là lần đầu tôi tham dự một sự kiện công nghệ quy mô lớn. Không gian sự kiện tổ chức tại tầng 26 tòa nhà Bitexco khá chuyên nghiệp. Tôi đến từ sớm nên có thời gian đi một vòng xem các gian trưng bày trước khi các phiên chính bắt đầu.
+Đây là lần đầu em tham dự một sự kiện công nghệ quy mô lớn. Không gian sự kiện tổ chức tại tầng 26 tòa nhà Bitexco khá chuyên nghiệp. Em đến từ sớm nên có thời gian đi một vòng xem các gian trưng bày trước khi các phiên chính bắt đầu.
 
-Phần tôi thấy hữu ích nhất là được ngồi nghe các chuyên gia trình bày vấn đề thực tế mà họ đang giải quyết, chứ không phải lý thuyết trong sách giáo khoa. Có những khái niệm tôi đã đọc qua nhưng chỉ đến khi nghe người trong ngành giải thích trong ngữ cảnh cụ thể mới thực sự hiểu được.
+Phần em thấy hữu ích nhất là được ngồi nghe các chuyên gia trình bày vấn đề thực tế mà họ đang giải quyết, chứ không phải lý thuyết trong sách giáo khoa. Có những khái niệm em đã đọc qua nhưng chỉ đến khi nghe người trong ngành giải thích trong ngữ cảnh cụ thể mới thực sự hiểu được.
 
-Điểm chưa tốt là tôi chưa chủ động hỏi hoặc nói chuyện nhiều với những người xung quanh. Lần sau tham dự sự kiện tương tự, tôi muốn chuẩn bị sẵn vài câu hỏi để trao đổi trực tiếp với diễn giả hoặc các bạn cùng tham dự.
+Điểm chưa tốt là em chưa chủ động hỏi hoặc nói chuyện nhiều với những người xung quanh. Lần sau tham dự sự kiện tương tự, em muốn chuẩn bị sẵn vài câu hỏi để trao đổi trực tiếp với diễn giả hoặc các bạn cùng tham dự.
 
 ### Hình ảnh sự kiện
 

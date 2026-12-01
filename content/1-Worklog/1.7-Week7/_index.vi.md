@@ -23,8 +23,8 @@ pre: " <b> 1.7. </b> "
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |:---:|---|:---:|:---:|---|
 | 2 | Thực hiện kiểm tra đánh giá test lại hệ thống lần cuối trước khi submission. | 23/11/2026 | 24/11/2026 |  |
-| 4 | Thực hiện đọc tài liệu đã lưu và viết workshop ở các phần được giao.<br>&emsp; - Đọc tài liệu và viết workshop phần 5.4-Delpoyment.<br>&emsp; - Đọc tài liệu và viết workshop phần 5.6.3-CloudWatch-Dashboard.<br>&emsp; - Đọc tài liệu và viết workshop phần 5.6.4-Cost-Monitoring-Alerts.<br>&emsp; - Đọc tài liệu và viết workshop phần 5.6.5-CloudWatch-Logs-Log-Insight | 25/12/2026 | 26/09/2026 |  |
-| 6 | - Thực hiện sửa lại phần workshop: 5.4.6-Setup-GitHub-Action-Workflow. | 27/09/2026 | 28/09/2026 |  |
+| 4 | Thực hiện đọc tài liệu đã lưu và viết workshop ở các phần được giao.<br>&emsp; - Đọc tài liệu và viết workshop phần 5.4-Delpoyment.<br>&emsp; - Đọc tài liệu và viết workshop phần 5.6.3-CloudWatch-Dashboard.<br>&emsp; - Đọc tài liệu và viết workshop phần 5.6.4-Cost-Monitoring-Alerts.<br>&emsp; - Đọc tài liệu và viết workshop phần 5.6.5-CloudWatch-Logs-Log-Insight | 25/11/2026 | 26/11/2026 |  |
+| 6 | - Thực hiện sửa lại phần workshop: 5.4.6-Setup-GitHub-Action-Workflow. | 27/11/2026 | 28/11/2026 |  |
 
 ### Kết quả đạt được tuần 7:
 

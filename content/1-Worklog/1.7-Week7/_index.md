@@ -17,8 +17,8 @@ pre: " <b> 1.7. </b> "
 | Day | Task | Start Date | Completion Date | Reference Material |
 |:---:|---|:---:|:---:|---|
 | 2 | - Performed a final system evaluation and testing before submission. | 23/11/2026 | 24/11/2026 |  |
-| 4 | - Read saved documentation and wrote workshop sections for the assigned parts.<br>&emsp; - Read documentation and wrote workshop section 5.4-Deployment.<br>&emsp; - Read documentation and wrote workshop section 5.6.3-CloudWatch-Dashboard.<br>&emsp; - Read documentation and wrote workshop section 5.6.4-Cost-Monitoring-Alerts.<br>&emsp; - Read documentation and wrote workshop section 5.6.5-CloudWatch-Logs-Log-Insights. | 25/12/2026 | 26/09/2026 |  |
-| 6 | - Revised the workshop section: 5.4.6-Setup-GitHub-Action-Workflow. | 27/09/2026 | 28/09/2026 |  |
+| 4 | - Read saved documentation and wrote workshop sections for the assigned parts.<br>&emsp; - Read documentation and wrote workshop section 5.4-Deployment.<br>&emsp; - Read documentation and wrote workshop section 5.6.3-CloudWatch-Dashboard.<br>&emsp; - Read documentation and wrote workshop section 5.6.4-Cost-Monitoring-Alerts.<br>&emsp; - Read documentation and wrote workshop section 5.6.5-CloudWatch-Logs-Log-Insights. | 25/11/2026 | 26/11/2026 |  |
+| 6 | - Revised the workshop section: 5.4.6-Setup-GitHub-Action-Workflow. | 27/11/2026 | 28/11/2026 |  |
 
 ### Week 7 Achievements:
 

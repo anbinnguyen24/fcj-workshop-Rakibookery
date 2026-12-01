@@ -28,11 +28,11 @@ Phiên này giới thiệu khả năng xử lý đồng thời **128 request** v
 
 #### Amazon SQS và hệ thống bất đồng bộ
 
-Phần này giải thích tại sao các hệ thống hiện đại cần xử lý bất đồng bộ và cách SQS giúp tách rời các thành phần. Liên quan trực tiếp đến nội dung tuần 7 trong worklog nên tôi theo dõi khá dễ.
+Phần này giải thích tại sao các hệ thống hiện đại cần xử lý bất đồng bộ và cách SQS giúp tách rời các thành phần. Liên quan trực tiếp đến nội dung tuần 7 trong worklog nên em theo dõi khá dễ.
 
 #### Hành trình thực tập AWS của bạn Trần Minh Tuấn
 
-Đây là phần tôi thấy thiết thực nhất. **Bạn Trần Minh Tuấn**, sinh viên FPT University, chia sẻ lộ trình học AWS sau 1,5 tháng thực tập.
+Đây là phần em thấy thiết thực nhất. **Bạn Trần Minh Tuấn**, sinh viên FPT University, chia sẻ lộ trình học AWS sau 1,5 tháng thực tập.
 
 Ba nguồn học bạn giới thiệu:
 - **AWS Study Group**: lab từng bước bằng tiếng Việt, phù hợp để bắt đầu.
@@ -41,11 +41,11 @@ Ba nguồn học bạn giới thiệu:
 
 Lộ trình gợi ý: học nền tảng trên Skill Builder → thực hành lab → ghi lại lỗi → làm dự án nhỏ → viết bài đăng Builder Center.
 
-Mẹo quan trọng nhất bạn nhắc: **luôn cleanup tài nguyên sau mỗi lab**. Một bạn trong nhóm quên cleanup và hết 200 USD credit, thậm chí bill lên đến khoảng 760 USD trong một tuần. Nghe xong tôi mới hiểu tại sao mục "dọn dẹp tài nguyên" xuất hiện ở cuối mọi workshop.
+Mẹo quan trọng nhất bạn nhắc: **luôn cleanup tài nguyên sau mỗi lab**. Một bạn trong nhóm quên cleanup và hết 200 USD credit, thậm chí bill lên đến khoảng 760 USD trong một tuần. Nghe xong em mới hiểu tại sao mục "dọn dẹp tài nguyên" xuất hiện ở cuối mọi workshop.
 
 #### Mã nguồn mở
 
-Phần cuối hướng dẫn cách thực hiện đóng góp mã nguồn mở đầu tiên và duy trì thói quen đó theo thời gian. Tôi chưa bao giờ nghĩ đến việc này trước đây nên phần này mở ra hướng khá mới.
+Phần cuối hướng dẫn cách thực hiện đóng góp mã nguồn mở đầu tiên và duy trì thói quen đó theo thời gian. Em chưa bao giờ nghĩ đến việc này trước đây nên phần này mở ra hướng khá mới.
 
 ### Những điều rút ra
 
@@ -63,9 +63,9 @@ Phần cuối hướng dẫn cách thực hiện đóng góp mã nguồn mở đ
 
 ### Trải nghiệm tại sự kiện
 
-Community Day khác với Event 1 và 2 ở chỗ người nói không chỉ là chuyên gia doanh nghiệp mà còn có các bạn thực tập sinh như mình. Điều đó làm cho nội dung gần hơn với những vấn đề tôi đang gặp thực tế.
+Community Day khác với Event 1 và 2 ở chỗ người nói không chỉ là chuyên gia doanh nghiệp mà còn có các bạn thực tập sinh như mình. Điều đó làm cho nội dung gần hơn với những vấn đề em đang gặp thực tế.
 
-Phần tôi thấy có giá trị nhất là nghe bạn Tuấn chia sẻ. Khi người chia sẻ chỉ đi trước mình vài tuần, những gì họ nói cụ thể và áp dụng được ngay, không mang tính lý thuyết. Câu chuyện về 760 USD bill tôi chắc sẽ nhớ lâu hơn bất kỳ bài lab nào về AWS Cost Management.
+Phần em thấy có giá trị nhất là nghe bạn Tuấn chia sẻ. Khi người chia sẻ chỉ đi trước mình vài tuần, những gì họ nói cụ thể và áp dụng được ngay, không mang tính lý thuyết. Câu chuyện về 760 USD bill em chắc sẽ nhớ lâu hơn bất kỳ bài lab nào về AWS Cost Management.
 
 ### Một số hình ảnh sự kiện
 

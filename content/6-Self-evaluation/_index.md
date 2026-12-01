@@ -31,15 +31,8 @@ To objectively reflect on my internship, I have assessed myself based on the fol
 
 ### Needs Improvement
 
-- **Professional knowledge & skills:** Although I practiced many AWS services, I have not yet mastered log analysis, system monitoring and troubleshooting when multiple services are integrated. I need to spend more time on focused hands-on practice.
-- **Ability to learn:** My pace of absorbing new topics is still slow in some areas. I need to proactively seek out documentation and practice immediately rather than just reviewing theory.
-- **Proactiveness:** For some group project tasks, I still waited for guidance instead of researching and finding a direction on my own. I need to improve how independently I approach research and propose solutions.
-- **Sense of responsibility:** Some tasks were completed later than planned. I need to manage my time better and update the team on progress more regularly.
-- **Discipline:** Work log entries and test results were incomplete in some weeks. I need to keep this habit consistent.
-- **Progressive mindset:** I need to receive feedback more openly and follow up with a concrete action plan each time I receive comments.
-- **Communication:** My ability to present technical content and use English in the workplace is still limited. I need to practice both skills more.
-- **Teamwork:** I need to share progress more proactively and support team members sooner, not just focus on my own tasks.
-- **Professional conduct:** I need to pay more attention to workplace conduct, respect colleagues' time and follow the team's shared processes.
-- **Problem-solving skills:** When I encountered errors during practice, I often spent a long time finding the cause. I need to develop a more systematic approach to diagnosing problems.
-- **Contribution to project/team:** At the moment I mainly complete assigned work. I need to suggest improvements and contribute ideas to the team more actively.
-- **Overall:** Looking back at 8 weeks of internship, I have built a relatively broad AWS knowledge base but still lack depth. I need to build better habits around planned learning and working, combining theory with regular hands-on practice to develop well-rounded skills throughout the rest of the program.
+The most noticeable pattern I noticed about myself over these 8 weeks is a tendency to **need step-by-step guidance** — what could be called wanting someone to hold my hand through the process. When documentation was up to date and matched the actual interface, I could follow along fine. But when it was outdated — for example, when setting up VPC following a guide where the AWS console had already changed and the steps no longer matched — I got stuck and spent far more time than necessary instead of figuring it out on my own. Mr. Gia Hưng made it clear at the start of the Bootcamp that no one would hold your hand, and that learning to find answers independently is what it takes to survive in the AI era. I understood that, but in practice this is still something I genuinely need to work on.
+
+In terms of my role within the team, I mostly received and completed assigned tasks — setting up VPC, creating the ECS Cluster and Task Definition. I rarely asked questions or contributed ideas beyond my own scope of work. As a result, I understood the project broadly but not deeply: I knew what my part did, but I had not fully grasped why it was designed that way, how it connected to the other components, or what would break if the structure changed.
+
+After 8 weeks, I can see that I understand the overall AWS picture in the context of this project better than when I started. But that understanding is still shallow — I can follow guides and know what the services are, but I am not yet at the point where I could design something from scratch or debug without documentation. These are the gaps I need to keep working on.

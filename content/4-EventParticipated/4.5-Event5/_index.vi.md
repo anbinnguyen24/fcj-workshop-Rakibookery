@@ -18,7 +18,7 @@ pre: " <b> 4.5. </b> "
 
 #### Đổi mới và công nghệ
 
-Dr. Vogels nhấn mạnh rằng đổi mới không phải là làm điều gì đó hoàn toàn mới mà là liên tục cải thiện những thứ đã có. Ông kể về cách Amazon xây dựng văn hóa thử nghiệm nội bộ, nơi thất bại được coi là một phần bình thường của quá trình. Điều này khác khá nhiều với cách tôi thường nghĩ về "thành công" trong công nghệ.
+Dr. Vogels nhấn mạnh rằng đổi mới không phải là làm điều gì đó hoàn toàn mới mà là liên tục cải thiện những thứ đã có. Ông kể về cách Amazon xây dựng văn hóa thử nghiệm nội bộ, nơi thất bại được coi là một phần bình thường của quá trình. Điều này khác khá nhiều với cách em thường nghĩ về "thành công" trong công nghệ.
 
 #### Điện toán đám mây
 
@@ -30,7 +30,7 @@ Dr. Vogels không nói AI theo kiểu hype mà tập trung vào câu hỏi AI đ
 
 #### Kỹ thuật ở quy mô lớn
 
-Phần này tôi thấy khá thực tế. Ông nói về việc xây dựng hệ thống phải chịu được hàng triệu request mỗi giây mà không sập, và cách Amazon tiếp cận vấn đề reliability. Hai từ ông nhắc đi nhắc lại là **simplicity** và **ownership**, nghĩa là giữ hệ thống đơn giản và mỗi team chịu trách nhiệm hoàn toàn với phần mình làm.
+Phần này em thấy khá thực tế. Ông nói về việc xây dựng hệ thống phải chịu được hàng triệu request mỗi giây mà không sập, và cách Amazon tiếp cận vấn đề reliability. Hai từ ông nhắc đi nhắc lại là **simplicity** và **ownership**, nghĩa là giữ hệ thống đơn giản và mỗi team chịu trách nhiệm hoàn toàn với phần mình làm.
 
 ### Những điều rút ra
 
@@ -49,8 +49,5 @@ Phần này tôi thấy khá thực tế. Ông nói về việc xây dựng hệ
 
 Fireside chat có format khá thoải mái, không phải bài thuyết trình một chiều mà là hỏi đáp giữa người dẫn chương trình và Dr. Vogels. Nhờ vậy phần chia sẻ tự nhiên hơn và có nhiều câu chuyện thực tế hơn so với Event 1.
 
-Điều tôi nhớ nhất là lúc Dr. Vogels nói về giai đoạn đầu xây dựng AWS và cả team bị hoài nghi. Nghe xong tôi nghĩ đến việc mình hay bỏ cuộc quá sớm khi gặp khó. Phần đó không liên quan gì đến AWS nhưng lại là điều tôi mang về nhiều nhất từ buổi hôm đó.
+Điều em nhớ nhất là lúc Dr. Vogels nói về giai đoạn đầu xây dựng AWS và cả team bị hoài nghi. Nghe xong em nghĩ đến việc mình hay bỏ cuộc quá sớm khi gặp khó. Phần đó không liên quan gì đến AWS nhưng lại là điều em mang về nhiều nhất từ buổi hôm đó.
 
-<!-- ### Hình ảnh sự kiện
-
-![Fireside Chat with Dr. Werner Vogels - Hình 1](/fcj-workshop-nhat/images/event2.jpg) -->
