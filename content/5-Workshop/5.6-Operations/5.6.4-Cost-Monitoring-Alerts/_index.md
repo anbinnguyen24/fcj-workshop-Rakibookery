@@ -47,9 +47,9 @@ Open the **AWS Billing and Cost Management Console** → select **Budgets** and 
 
 ### 5.6.4.3. Configure Alerts and Review Budget Details
 
-Open **Budgets** → select `raki-monthly-budget` to view the details and check **Budget health** as well as configure the alert thresholds (**Alerts**):
+Open **Budgets** → select `My-200$-budget` to view the details and check **Budget health** as well as configure the alert thresholds (**Alerts**):
 
-**Budget health:** The status displays as **Healthy** when the current cost (**Current vs. budgeted**) has not exceeded the $40.00 limit.
+**Budget health:** The status displays as **Healthy** when the current cost (**Current vs. budgeted**) has not exceeded the $200.00 limit.
 
 **Configure 3 alert thresholds (Alerts):**
 

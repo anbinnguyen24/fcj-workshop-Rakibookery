@@ -47,9 +47,9 @@ Mở **AWS Billing and Cost Management Console** → chọn **Budgets** và ch�
 
 ### 5.6.4.3. Thiết lập Cảnh báo (Alerts) và Kiểm tra Trang Chi tiết Ngân sách
 
-Mở **Budgets** → chọn `raki-monthly-budget` để xem thông tin chi tiết và kiểm tra trạng thái **Budget health** cũng như cấu hình các ngưỡng cảnh báo (**Alerts**):
+Mở **Budgets** → chọn `My-200$-budget` để xem thông tin chi tiết và kiểm tra trạng thái **Budget health** cũng như cấu hình các ngưỡng cảnh báo (**Alerts**):
 
-**Budget health:** Trạng thái hiển thị **Healthy** khi chi phí hiện tại (**Current vs. budgeted**) chưa vượt quá hạn mức $40.00.
+**Budget health:** Trạng thái hiển thị **Healthy** khi chi phí hiện tại (**Current vs. budgeted**) chưa vượt quá hạn mức $200.00.
 
 **Cấu hình 3 ngưỡng cảnh báo (Alerts):**
 
