@@ -25,7 +25,8 @@ chapter: false
 
 &emsp; **Thời gian thực tập:** Từ ngày 12/10/2026  đến ngày 05/12/2026
 
-![Your profile picture](images/vanan_avatar.jpg)
+![Your profile picture](/fcj-workshop-Rakibookery/images/vanan_avatar.jpg)
+
 
 
 

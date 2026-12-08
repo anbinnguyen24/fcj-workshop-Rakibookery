@@ -27,7 +27,7 @@ chapter: false
 
 &emsp; **Internship Duration:** From 12/10/2026 to 05/12/2026
 
-![Your profile picture](images/vanan_avatar.jpg)
+![Your profile picture](/fcj-workshop-Rakibookery/images/vanan_avatar.jpg)
 
 ### Report Content
 
