@@ -30,9 +30,9 @@ After completing this section, the system will be tested and verified as follows
 2. Select **Login** and enter the registered customer account credentials.
 3. Click **Login** and verify the session status.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/12-login-form.png)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/12-login-form.png)
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/13-login-success.png)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/13-login-success.png)
 
 4. Check the personal account, shopping cart, orders and logout menu entries.
 
@@ -53,11 +53,11 @@ After completing this section, the system will be tested and verified as follows
 
 1. Open the book list on the home page or catalog page and verify the 20 products.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/02-shop.jpg)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/02-shop.jpg)
 
 2. Select a book to open its product detail page.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/03-product-detail.jpg)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/03-product-detail.jpg)
 
 3. Check the cover image, book title, author, publisher, description and price.
 
@@ -78,20 +78,20 @@ After completing this section, the system will be tested and verified as follows
 1. Select a book and click **Add to cart**.
 2. Open the cart and verify quantity and totals. Two copies of Harry Potter total VND 360,000.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/04-cart.jpg)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/04-cart.jpg)
 
 3. Apply a promotion code if available. The input field is available, but the result of applying a code remains unverified.
 4. Proceed to place the order. Test PayPal Sandbox with an order of two books worth VND 240,000. The payment window displays USD 9.60.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/14-paypal-sandbox.png)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/14-paypal-sandbox.png)
 
 5. Verify the **Order placed successfully** notification.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/15-order-success.png)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/15-order-success.png)
 
 6. Select **View order**. Cross-check order number 75, its two products, the VND 240,000 total, the PayPal payment method and the Pending confirmation status.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/16-order-detail.png)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/16-order-detail.png)
 
 
 **Exception cases:**
@@ -121,11 +121,11 @@ After completing this section, the system will be tested and verified as follows
 - Case 3: Lambda image processing fails.
 - Case 4: A product has no image. When checking the test product `abc`, the interface displays the default **No Product Image Available** placeholder.
 
-  ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/23-upload-image-placeholder.jpg)
+  ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/23-upload-image-placeholder.jpg)
 
 - Case 5: A product image fails to load. When checking **The Song of Achilles**, the cover image is not displayed and the browser displays alternative text. The adjacent product's cover image still loads correctly.
 
-  ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/24-upload-image-load-error.jpg)
+  ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/24-upload-image-load-error.jpg)
 
 The test confirms that the interface displays a default image for products without images and identifies one instance of a cover image failing to load. The image URL, S3 Media object and Lambda logs must be checked to establish the cause and complete verification of the upload workflow.
 
@@ -140,27 +140,27 @@ The test confirms that the interface displays a default image for products witho
 
 1. Sign in as an administrator and open **Dashboard**. Check the order count, revenue, user count, product count and statistical charts.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/17-admin-dashboard.png)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/17-admin-dashboard.png)
 
 2. Open **Product Management** and check the book list, images, statuses and action buttons.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/18-admin-products.png)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/18-admin-products.png)
 
 3. Open **Category Management** and verify the five book categories.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/19-admin-categories.png)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/19-admin-categories.png)
 
 4. Open **Order Management**. Check the order list. Order number 75 has a total of VND 240,000, the PayPal payment method and the Pending confirmation status.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/20-admin-orders.png)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/20-admin-orders.png)
 
 5. Open **User Management**. Verify the user list, Customer/Admin roles and account statuses.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/21-admin-users.png)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/21-admin-users.png)
 
 6. Open **Promotion Management**. Verify three promotion codes with 10%, 20% and 30% discounts.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/22-admin-promotions.png)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/22-admin-promotions.png)
 
 
 **Exception cases:**
@@ -182,7 +182,7 @@ The test confirms that the interface displays a default image for products witho
 2. Enter a question asking for a recommendation for a book about artificial intelligence available at RakiBookery.
 3. Verify the response: Dẫn nhập ngắn về khoa học - Trí tuệ nhân tạo, VND 180,000, with 24 copies available.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/06-chatbot.jpg)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/06-chatbot.jpg)
 
 
 **Exception cases:**
@@ -202,15 +202,15 @@ The test confirms that the interface displays a default image for products witho
 
 1. Enter invalid data in the registration form and verify validation messages.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/07-registration-validation.jpg)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/07-registration-validation.jpg)
 
 2. Observe the error message during a rejected login attempt.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/01-login-failed.jpg)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/01-login-failed.jpg)
 
 3. Start checkout while unauthenticated and verify the warning.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/05-checkout-login-required.jpg)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/05-checkout-login-required.jpg)
 
 4. Continue browsing the catalog and using the cart.
 
@@ -232,19 +232,19 @@ The test confirms that the interface displays a default image for products witho
 1. Use browser Developer Tools to emulate a mobile viewport of 390 × 844 px.
 2. Check the home page interface.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/08-mobile-home.jpg)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/08-mobile-home.jpg)
 
 3. Check the book detail page.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/09-mobile-detail.jpg)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/09-mobile-detail.jpg)
 
 4. Check the shopping cart, total amount and horizontal scrolling functionality.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/10-mobile-cart.jpg)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/10-mobile-cart.jpg)
 
 5. Check the login form on mobile.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/11-mobile-login.jpg)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/11-mobile-login.jpg)
 
 
 ### 5.6.6.2. Test summary

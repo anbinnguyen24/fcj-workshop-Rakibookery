@@ -25,17 +25,17 @@ By default, CloudWatch stores Logs indefinitely. To optimize storage costs, conf
 2. Navigate to the **CloudWatch** service.
 3. Select **Log groups**.
 
-![Figure 78.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image078.png)
+![Figure 78.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image078.png)
 
 4. Select the Log Group to configure.
 5. Select **Actions → Edit retention setting**.
 
-![Figure 79.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image079.png)
+![Figure 79.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image079.png)
 
 6. Under **Retention setting**, select **30 Days**.
 7. Click **Save** to save the configuration.
 
-![Figure 80.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image080.png)
+![Figure 80.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image080.png)
 
 > **Note:** Repeat the same procedure for all Log Groups in the system to ensure the retention policy is applied consistently.
 
@@ -62,13 +62,13 @@ or
 
 4. Keep the default settings.
 
-![Figure 81.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image081.png)
+![Figure 81.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image081.png)
 
 5. Click **Create** to complete the process.
 
 6. After the Log Group is successfully created, it will appear in the list.
 
-![Figure 78.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image078.png)
+![Figure 78.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image078.png)
 
 ---
 
@@ -85,7 +85,7 @@ To allow ECS containers to send Logs directly to CloudWatch, configure the **Log
    - **awslogs-region:** `ap-southeast-1`
    - **awslogs-stream-prefix:** `app`
 
-![Figure 82.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image082.png)
+![Figure 82.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image082.png)
 
 5. Save the new Task Definition.
 6. Update the ECS Service to use the newly created Revision.
@@ -115,9 +115,9 @@ Common queries you can run:
 
 > **Note:** If **Log Analytics** does not appear in the navigation menu, check whether the account has opted in. You can still access **Logs Insights** as before and switch to Log Analytics at any time.
 
-![Figure 86.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image086.png)
+![Figure 86.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image086.png)
 
-![Figure 85.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image085.png)
+![Figure 85.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image085.png)
 
 ---
 
@@ -129,7 +129,7 @@ VPC Flow Logs record all network traffic entering and leaving the VPC, supportin
 2. Select **Your VPCs**.
 3. Select the VPC used by the system.
 
-![Figure 83.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image083.png)
+![Figure 83.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image083.png)
 
 
 4. Select the **Flow logs** tab.
@@ -143,9 +143,9 @@ VPC Flow Logs record all network traffic entering and leaving the VPC, supportin
 
 7. Click **Create flow log** to complete the configuration.
 
-![Figure 84.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image084.png)
+![Figure 84.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image084.png)
 
-![Figure 87.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image087.png)
+![Figure 87.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image087.png)
 
 ---
 
@@ -173,7 +173,7 @@ fields @timestamp, @message
    - Queries return the expected data.
    - Logs can be searched by keywords or Log level.
 
-![Figure 88.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image088.png)
+![Figure 88.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image088.png)
 
 6. Confirm that new Logs continue to be updated while the application is running.
 7. Complete the CloudWatch Logs and Log Analytics configuration.

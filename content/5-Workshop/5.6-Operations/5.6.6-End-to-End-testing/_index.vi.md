@@ -30,9 +30,9 @@ Sau khi hoàn thành phần này, hệ thống sẽ được kiểm tra và xác
 2. Chọn **Đăng nhập** và nhập thông tin tài khoản khách hàng đã đăng ký.
 3. Nhấn **Đăng nhập** và kiểm tra trạng thái phiên.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/12-login-form.png)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/12-login-form.png)
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/13-login-success.png)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/13-login-success.png)
 
 4. Kiểm tra menu tài khoản cá nhân, giỏ hàng, đơn hàng và đăng xuất.
 
@@ -53,11 +53,11 @@ Sau khi hoàn thành phần này, hệ thống sẽ được kiểm tra và xác
 
 1. Tại trang chủ hoặc trang danh mục, mở danh sách sách và kiểm tra 20 sản phẩm.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/02-shop.jpg)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/02-shop.jpg)
 
 2. Chọn một cuốn sách để xem trang chi tiết.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/03-product-detail.jpg)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/03-product-detail.jpg)
 
 3. Kiểm tra ảnh bìa, tên sách, tác giả, nhà xuất bản, mô tả và giá.
 
@@ -78,20 +78,20 @@ Sau khi hoàn thành phần này, hệ thống sẽ được kiểm tra và xác
 1. Chọn sách và nhấn **Thêm vào giỏ hàng**.
 2. Vào giỏ hàng, kiểm tra số lượng và tổng tiền. Hai cuốn Harry Potter có tổng tiền 360.000 ₫.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/04-cart.jpg)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/04-cart.jpg)
 
 3. Áp dụng mã khuyến mãi nếu có. Giao diện đã có trường nhập mã; kết quả áp dụng chưa được xác minh.
 4. Tiến hành đặt hàng. Kiểm thử PayPal Sandbox với đơn gồm hai sách trị giá 240.000 ₫; cửa sổ thanh toán hiển thị 9,60 USD.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/14-paypal-sandbox.png)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/14-paypal-sandbox.png)
 
 5. Kiểm tra thông báo **Đặt hàng thành công**.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/15-order-success.png)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/15-order-success.png)
 
 6. Chọn **Xem đơn hàng**. Đối chiếu đơn hàng số 75, hai sản phẩm, tổng 240.000 ₫, phương thức PayPal và trạng thái Chờ xác nhận.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/16-order-detail.png)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/16-order-detail.png)
 
 
 **Trường hợp ngoại lệ:**
@@ -121,11 +121,11 @@ Sau khi hoàn thành phần này, hệ thống sẽ được kiểm tra và xác
 - TH3: Lambda xử lý ảnh thất bại.
 - TH4: Sản phẩm chưa có ảnh. Khi kiểm tra sản phẩm thử nghiệm `abc`, giao diện hiển thị ảnh mặc định **No Product Image Available**.
 
-  ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/23-upload-image-placeholder.jpg)
+  ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/23-upload-image-placeholder.jpg)
 
 - TH5: Ảnh sản phẩm không tải được. Khi kiểm tra sách **The Song of Achilles**, ảnh bìa không hiển thị và trình duyệt hiển thị văn bản thay thế; ảnh bìa của sản phẩm bên cạnh vẫn tải được.
 
-  ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/24-upload-image-load-error.jpg)
+  ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/24-upload-image-load-error.jpg)
 
 Kết quả kiểm thử xác nhận giao diện có ảnh mặc định cho sản phẩm chưa có ảnh, đồng thời ghi nhận một trường hợp ảnh bìa tải thất bại. Cần kiểm tra đường dẫn ảnh, object trong S3 Media và log Lambda để xác minh nguyên nhân và hoàn tất kiểm thử luồng upload.
 
@@ -140,27 +140,27 @@ Kết quả kiểm thử xác nhận giao diện có ảnh mặc định cho s�
 
 1. Đăng nhập bằng tài khoản Admin và mở **Tổng quan**. Kiểm tra số lượng đơn hàng, doanh thu, người dùng, sản phẩm và biểu đồ thống kê.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/17-admin-dashboard.png)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/17-admin-dashboard.png)
 
 2. Chọn **Quản lý sản phẩm** và kiểm tra danh sách sách, hình ảnh, trạng thái và các nút thao tác.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/18-admin-products.png)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/18-admin-products.png)
 
 3. Chọn **Quản lý thể loại** và kiểm tra danh sách năm thể loại sách.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/19-admin-categories.png)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/19-admin-categories.png)
 
 4. Chọn **Quản lý đơn hàng**. Kiểm tra danh sách, đơn hàng số 75 có tổng 240.000 ₫, phương thức PayPal và trạng thái Chờ xác nhận.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/20-admin-orders.png)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/20-admin-orders.png)
 
 5. Chọn **Quản lý người dùng**. Kiểm tra danh sách, vai trò Khách hàng/Admin và trạng thái tài khoản.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/21-admin-users.png)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/21-admin-users.png)
 
 6. Chọn **Quản lý khuyến mãi**. Kiểm tra ba mã khuyến mãi và mức giảm 10%, 20%, 30%.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/22-admin-promotions.png)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/22-admin-promotions.png)
 
 
 **Trường hợp ngoại lệ:**
@@ -182,7 +182,7 @@ Kết quả kiểm thử xác nhận giao diện có ảnh mặc định cho s�
 2. Nhập câu hỏi gợi ý một cuốn sách về trí tuệ nhân tạo đang có tại RakiBookery.
 3. Kiểm tra kết quả trả về: Dẫn nhập ngắn về khoa học - Trí tuệ nhân tạo, giá 180.000 VNĐ, còn 24 cuốn.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/06-chatbot.jpg)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/06-chatbot.jpg)
 
 
 **Trường hợp ngoại lệ:**
@@ -202,15 +202,15 @@ Kết quả kiểm thử xác nhận giao diện có ảnh mặc định cho s�
 
 1. Nhập dữ liệu không hợp lệ vào form đăng ký và kiểm tra thông báo validation.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/07-registration-validation.jpg)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/07-registration-validation.jpg)
 
 2. Quan sát thông báo lỗi ở lần đăng nhập bị từ chối.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/01-login-failed.jpg)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/01-login-failed.jpg)
 
 3. Thực hiện checkout khi chưa đăng nhập, kiểm tra cảnh báo.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/05-checkout-login-required.jpg)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/05-checkout-login-required.jpg)
 
 4. Tiếp tục sử dụng chức năng duyệt sách và giỏ hàng.
 
@@ -232,19 +232,19 @@ Kết quả kiểm thử xác nhận giao diện có ảnh mặc định cho s�
 1. Dùng Developer Tools trên trình duyệt để giả lập viewport mobile 390 × 844 px.
 2. Kiểm tra giao diện trang chủ.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/08-mobile-home.jpg)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/08-mobile-home.jpg)
 
 3. Kiểm tra trang chi tiết sách.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/09-mobile-detail.jpg)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/09-mobile-detail.jpg)
 
 4. Kiểm tra giỏ hàng, tổng tiền và khả năng cuộn ngang.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/10-mobile-cart.jpg)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/10-mobile-cart.jpg)
 
 5. Kiểm tra form đăng nhập trên mobile.
 
-   ![](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/11-mobile-login.jpg)
+   ![](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.6-End-to-End-testing/11-mobile-login.jpg)
 
 
 ### 5.6.6.2. Tổng kết kiểm thử

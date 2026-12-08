@@ -18,7 +18,7 @@ Mở CloudFront Console → Distributions và chọn Create distribution, sau đ
 
 **Domain (Route 53 manage   d domain – optional):** Để trống vì dự án dùng URL mặc định `*.cloudfront.net` do AWS cấp.
 
-![134447.png](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.2-CloudFront-CDN-Setup/134447.png)
+![134447.png](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.2-CloudFront-CDN-Setup/134447.png)
 
 ### 5.6.2.2. Cấu hình S3 Origin và OAC
 
@@ -34,15 +34,15 @@ Mở CloudFront Console → Distributions và chọn Create distribution, sau đ
 
 **Cache settings:** Giữ tùy chọn **Use recommended cache settings tailored to serving S3 content**.
 
-![134701.png](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.2-CloudFront-CDN-Setup/134701.png)
+![134701.png](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.2-CloudFront-CDN-Setup/134701.png)
 
 ### 5.6.2.3. Điều chỉnh ALB Origin
 
 Sau khi khởi tạo, vào **Distributions**, chọn distribution vừa tạo, mở tab **Origins** và chỉnh sửa origin Elastic Load Balancing đã liên kết. Đặt *Protocol* là **HTTP only** để phù hợp với ALB/API hiện tại, tránh lỗi giao tiếp hoặc phản hồi `400 Bad Request` do không khớp giao thức.
 
-![134711.png](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.2-CloudFront-CDN-Setup/134711.png)
+![134711.png](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.2-CloudFront-CDN-Setup/134711.png)
 
-![135129.png](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.2-CloudFront-CDN-Setup/135129.png)
+![135129.png](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.2-CloudFront-CDN-Setup/135129.png)
 
 Đợi distribution có trạng thái **Enabled** và cập nhật hoàn tất, sau đó mở URL triển khai thực tế.
 

@@ -25,17 +25,17 @@ CloudWatch mặc định lưu trữ Log vô thời hạn. Để tối ưu chi ph
 2. Truy cập dịch vụ **CloudWatch**.
 3. Chọn **Log groups**.
 
-![Hình 78.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image078.png)
+![Hình 78.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image078.png)
 
 4. Chọn Log Group cần cấu hình.
 5. Chọn **Actions → Edit retention setting**.
 
-![Hình 79.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image079.png)
+![Hình 79.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image079.png)
 
 6. Trong mục **Retention setting**, chọn **30 Days**.
 7. Nhấn **Save** để lưu cấu hình.
 
-![Hình 80.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image080.png)
+![Hình 80.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image080.png)
 
 > **Lưu ý:** Thực hiện tương tự cho tất cả Log Group của hệ thống để đảm bảo chính sách lưu trữ được áp dụng thống nhất.
 
@@ -63,14 +63,14 @@ hoặc
 
 4. Giữ nguyên các thiết lập mặc định.
 
-![Hình 81.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image081.png)
+![Hình 81.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image081.png)
 
 
 5. Nhấn **Create** để hoàn tất.
 
 6. Sau khi tạo thành công, Log Group sẽ xuất hiện trong danh sách.
 
-![Hình 78.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image078.png)
+![Hình 78.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image078.png)
 
 ---
 
@@ -87,7 +87,7 @@ hoặc
    - **awslogs-region:** `ap-southeast-1`
    - **awslogs-stream-prefix:** `app`
 
-![Hình 82.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image082.png)
+![Hình 82.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image082.png)
 
 
 5. Lưu Task Definition mới.
@@ -118,9 +118,9 @@ Một số truy vấn thường dùng:
 
 > **Lưu ý:** Nếu không thấy **Log Analytics** trong menu, kiểm tra xem tài khoản đã opt-in chưa. Có thể vào **Logs Insights** như cũ và chuyển sang Log Analytics bất kỳ lúc nào.
 
-![Hình 86.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image086.png)
+![Hình 86.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image086.png)
 
-![Hình 85.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image085.png)
+![Hình 85.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image085.png)
 ---
 
 #### Bước 5. Cấu hình VPC Flow Logs
@@ -131,7 +131,7 @@ VPC Flow Logs giúp ghi nhận toàn bộ lưu lượng mạng đi vào và đi 
 2. Chọn **Your VPCs**.
 3. Chọn VPC của hệ thống.
 
-![Hình 83.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image083.png)
+![Hình 83.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image083.png)
 
 
 4. Chọn tab **Flow logs**.
@@ -146,9 +146,9 @@ VPC Flow Logs giúp ghi nhận toàn bộ lưu lượng mạng đi vào và đi 
 
 7. Nhấn **Create flow log** để hoàn tất.
 
-![Hình 84.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image084.png)
+![Hình 84.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image084.png)
 
-![Hình 87.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image087.png)
+![Hình 87.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image087.png)
 
 ---
 
@@ -176,7 +176,7 @@ fields @timestamp, @message
    - Truy vấn trả về đúng dữ liệu.
    - Có thể tìm kiếm theo từ khóa hoặc mức độ Log.
 
-![Hình 88.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image088.png)
+![Hình 88.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.5-CloudWatch-Logs-Log-Insights/image088.png)
 
 6. Xác nhận Log mới tiếp tục được cập nhật khi ứng dụng hoạt động.
 7. Hoàn tất cấu hình CloudWatch Logs và Log Analytics.

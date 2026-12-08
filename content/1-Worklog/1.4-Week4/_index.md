@@ -15,7 +15,7 @@ pre: " <b> 1.4. </b> "
 | Day | Task | Start Date | Completion Date | Reference Material |
 |:---:|---|:---:|:---:|---|
 | Mon | - Reviewed forgotten knowledge and revisited how to set up a VPC. | 02/11/2026 | 03/11/2026 | [Module 02-01](https://www.youtube.com/watch?v=O9Ac_vGHquM&list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&index=26) <br> [Module 02-02](https://www.youtube.com/watch?v=BPuD1l2hEQ4&list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&index=26) <br> [Module 02-03](https://www.youtube.com/watch?v=CXU8D3kyxIc&list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&index=27) <br> [Get Started with Amazon Virtual Private Cloud (VPC) and AWS Site-to-Site VPN](https://000003.awsfcaj.com/vi/) |
-| Wed | - Practiced setting up a VPC for the group project Rakibookery, including creating an Internet Gateway, Public and Private Subnets, a Route Table, and basic Security Groups. | 04/11/2026 | 06/11/2026 | [AWS Cloud Journey](https://cloudjourney.awsfcaj.com/)<br>[Task setup VPC on workshop](https://anbinnguyen24.github.io/fcj-workshop-template/vi/5-workshop/5.3-infrastructure/5.3.2-set-up-vpc/) |
+| Wed | - Practiced setting up a VPC for the group project Rakibookery, including creating an Internet Gateway, Public and Private Subnets, a Route Table, and basic Security Groups. | 04/11/2026 | 06/11/2026 | [AWS Cloud Journey](https://cloudjourney.awsfcaj.com/)<br>[Task setup VPC on workshop](https://anbinnguyen24.github.io/fcj-workshop-Rakibookery/vi/5-workshop/5.3-infrastructure/5.3.2-set-up-vpc/) |
 
 ### Week 4 Achievements:
 

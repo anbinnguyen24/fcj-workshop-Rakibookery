@@ -42,7 +42,7 @@ Hãy cùng phân tích kiến trúc theo từng lớp thông qua các thử nghi
 
 Hãy so sánh hai mô hình kiến trúc:
 
-![Sơ đồ kiến trúc](/fcj-workshop-nhat/images/AuroraPostgreeSQLwithDuckDB.png)
+![Sơ đồ kiến trúc](/fcj-workshop-Rakibookery/images/AuroraPostgreeSQLwithDuckDB.png)
 
 ### Mô hình A: ETL truyền thống và sao chép dữ liệu
 

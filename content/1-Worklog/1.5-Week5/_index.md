@@ -15,7 +15,7 @@ pre: " <b> 1.5. </b> "
 | Day | Task | Start Date | Completion Date | Reference Material |
 |:---:|---|:---:|:---:|---|
 | Mon | - Researched ECS Cluster and Task Definition.<br>&emsp; - Got a basic understanding of core ECS Cluster concepts.<br>&emsp; - Got a basic understanding of core Task Definition concepts.<br>&emsp; - Learned how to create an ECS Cluster and Task Definition. | 09/11/2026 | 11/11/2026 | [Amazon ECS task definitions](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/task_definitions.html) <br> [Amazon ECS clusters](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/clusters.html) |
-| Thu | - Completed the task of creating an ECS Cluster and Task Definition.<br>&emsp; - Tested and verified the setup. | 12/11/2026 | 14/11/2026 | [Create ECS Cluster + Task Definition](https://anbinnguyen24.github.io/fcj-workshop-template/vi/5-workshop/5.4-deployment/5.4.1-ecs-cluster-task-definition/) |
+| Thu | - Completed the task of creating an ECS Cluster and Task Definition.<br>&emsp; - Tested and verified the setup. | 12/11/2026 | 14/11/2026 | [Create ECS Cluster + Task Definition](https://anbinnguyen24.github.io/fcj-workshop-Rakibookery/vi/5-workshop/5.4-deployment/5.4.1-ecs-cluster-task-definition/) |
 
 ### Week 5 Achievements:
 

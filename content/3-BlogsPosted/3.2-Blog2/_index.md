@@ -41,7 +41,7 @@ Let's break down the architecture layer by layer through practical experiments.
 
 Let's contrast the two architectural paradigms:
 
-![Architecture Diagram](/fcj-workshop-nhat/images/AuroraPostgreeSQLwithDuckDB.png)
+![Architecture Diagram](/fcj-workshop-Rakibookery/images/AuroraPostgreeSQLwithDuckDB.png)
 
 ### Pattern A: Traditional ETL & Data Duplication
 ```text

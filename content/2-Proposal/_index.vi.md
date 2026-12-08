@@ -55,7 +55,7 @@ Trước khi triển khai đề xuất, dự án RakiBookery mới chỉ tồn t
 
 #### Kiến trúc tổng thể
 
-![AWS Diagram](/fcj-workshop-nhat/images/5-Workshop/5.1-Workshop-overview/aws_diagram.jpg)
+![AWS Diagram](/fcj-workshop-Rakibookery/images/5-Workshop/5.1-Workshop-overview/aws_diagram.jpg)
 
 Kiến trúc triển khai được xây dựng trên hai Availability Zone để cải thiện tính sẵn sàng:
 
@@ -96,7 +96,7 @@ Kiến trúc triển khai được xây dựng trên hai Availability Zone để
 
 #### Kiến trúc kết nối dịch vụ
 
-![AWS Diagram](/fcj-workshop-nhat/images/5-Workshop/5.1-Workshop-overview/aws_diagram2.jpg)
+![AWS Diagram](/fcj-workshop-Rakibookery/images/5-Workshop/5.1-Workshop-overview/aws_diagram2.jpg)
 
 - Người dùng truy cập ứng dụng qua Internet Gateway và Application Load Balancer (ALB).
 - Frontend và backend được đóng gói thành container, vận hành bằng Amazon ECS Fargate trong ECS Cluster.

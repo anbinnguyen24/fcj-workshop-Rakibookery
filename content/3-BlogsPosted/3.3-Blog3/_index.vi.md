@@ -35,7 +35,7 @@ Bài viết này sẽ không cung cấp hàng trăm dòng code mẫu để bạn
 
 Để hiểu rõ tại sao những hành vi trên lại xảy ra, chúng ta cần nhìn vào cách thức Boto3 giao tiếp với các phân vùng lưu trữ (partitions) của DynamoDB qua hai sơ đồ kiến trúc sau:
 
-![aws-architecture](/fcj-workshop-nhat/images/aws_blog3.png)
+![aws-architecture](/fcj-workshop-Rakibookery/images/aws_blog3.png)
 
 ### 1. Kiến trúc luồng trích xuất dữ liệu tổng thể
 

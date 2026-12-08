@@ -55,7 +55,7 @@ Prior to implementing this proposal, the RakiBookery project only existed as app
 
 #### Overall Architecture
 
-![AWS Diagram](/fcj-workshop-nhat/images/5-Workshop/5.1-Workshop-overview/aws_diagram.jpg)
+![AWS Diagram](/fcj-workshop-Rakibookery/images/5-Workshop/5.1-Workshop-overview/aws_diagram.jpg)
 The deployment architecture is built across two Availability Zones to improve high availability:
 
 * **Domain Name & Entry Protection (Edge & Security)**
@@ -102,7 +102,7 @@ The deployment architecture is built across two Availability Zones to improve hi
 
 #### Service Connection Architecture
 
-![AWS Diagram](/fcj-workshop-nhat/images/5-Workshop/5.1-Workshop-overview/aws_diagram2.jpg)
+![AWS Diagram](/fcj-workshop-Rakibookery/images/5-Workshop/5.1-Workshop-overview/aws_diagram2.jpg)
 
 - Users access the application through the Internet Gateway and Application Load Balancer (ALB).
 - The frontend and backend are packaged into containers and run on Amazon ECS Fargate inside the ECS Cluster.

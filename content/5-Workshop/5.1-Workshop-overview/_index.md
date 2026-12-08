@@ -40,7 +40,7 @@ To ensure stable system operation and early detection of incidents, the project 
 
 ### Overall Architecture
 
-![AWS Diagram](/fcj-workshop-nhat/images/5-Workshop/5.1-Workshop-overview/aws_diagram.jpg)
+![AWS Diagram](/fcj-workshop-Rakibookery/images/5-Workshop/5.1-Workshop-overview/aws_diagram.jpg)
 
 The RakiBookery architecture is divided into the following main layers:
 
@@ -85,7 +85,7 @@ RDS is placed in a private subnet with encryption and backup enabled. Secrets Ma
 
 ### ECS Deployment Architecture
 
-![ECS Deploy Diagram](/fcj-workshop-nhat/images/5-Workshop/5.1-Workshop-overview/aws_diagram2.jpg)
+![ECS Deploy Diagram](/fcj-workshop-Rakibookery/images/5-Workshop/5.1-Workshop-overview/aws_diagram2.jpg)
 
 The system uses an **ECS Cluster (Fargate)** with:
 - **Task Definition** configured with the image from ECR, environment variables, and secrets from Secrets Manager.

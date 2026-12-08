@@ -15,7 +15,7 @@ pre: " <b> 1.4. </b> "
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 |:---:|---|:---:|:---:|---|
 | 2 | - Ôn tập lại những kiến thức đã quên và xem lại cách tạo setup VPC | 02/11/2026 | 03/11/2026 | [Module 02-01](https://www.youtube.com/watch?v=O9Ac_vGHquM&list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&index=26)  <br> [Module 02-02](https://www.youtube.com/watch?v=BPuD1l2hEQ4&list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&index=26) <br> [Module 02-03](https://www.youtube.com/watch?v=CXU8D3kyxIc&list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&index=27) <br> [Bắt đầu với Amazon Virtual Private Cloud (VPC) và AWS Site-to-Site VPN](https://000003.awsfcaj.com/vi/) |
-| 4 | - Thực hành tạo VPC cho project nhóm là Rakibookery, tạo Internet GatewayTạo Public và Private Subnet, tạo Route Table, tạo Security Group cơ bản. | 04/11/2026 | 06/11/2026 | [AWS Cloud Journey](https://cloudjourney.awsfcaj.com/)<br>[Task setup VPC on workshop](https://anbinnguyen24.github.io/fcj-workshop-template/vi/5-workshop/5.3-infrastructure/5.3.2-set-up-vpc/) |
+| 4 | - Thực hành tạo VPC cho project nhóm là Rakibookery, tạo Internet GatewayTạo Public và Private Subnet, tạo Route Table, tạo Security Group cơ bản. | 04/11/2026 | 06/11/2026 | [AWS Cloud Journey](https://cloudjourney.awsfcaj.com/)<br>[Task setup VPC on workshop](https://anbinnguyen24.github.io/fcj-workshop-Rakibookery/vi/5-workshop/5.3-infrastructure/5.3.2-set-up-vpc/) |
 
 
 ### Kết quả đạt được tuần 4:

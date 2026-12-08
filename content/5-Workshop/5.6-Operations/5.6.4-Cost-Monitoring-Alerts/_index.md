@@ -22,13 +22,13 @@ Open the **AWS Billing and Cost Management Console** → select **Budgets** and 
 
 **Enter your budgeted amount ($):** Enter `200.00` (set a monthly budget limit of $200.00).
 
-![image045.jpg](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.4-Cost-Monitoring-Alerts/image045.jpg)
+![image045.jpg](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.4-Cost-Monitoring-Alerts/image045.jpg)
 
-![Choose the Cost budget type](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.4-Cost-Monitoring-Alerts/image046.png)
+![Choose the Cost budget type](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.4-Cost-Monitoring-Alerts/image046.png)
 
-![Set a recurring monthly budget](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.4-Cost-Monitoring-Alerts/image047.png)
+![Set a recurring monthly budget](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.4-Cost-Monitoring-Alerts/image047.png)
 
-![image048.jpg](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.4-Cost-Monitoring-Alerts/image048.png)
+![image048.jpg](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.4-Cost-Monitoring-Alerts/image048.png)
 
 ### 5.6.4.2. Configure the Budget Scope and Tags
 
@@ -43,7 +43,7 @@ Open the **AWS Billing and Cost Management Console** → select **Budgets** and 
 - **Key:** `Project` | **Value - optional:** `RakiBookery`
 - **Key:** `ManagedBy` | **Value - optional:** `CloudFormation` -->
 
-![image049.jpg](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.4-Cost-Monitoring-Alerts/image049.png)
+![image049.jpg](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.4-Cost-Monitoring-Alerts/image049.png)
 
 ### 5.6.4.3. Configure Alerts and Review Budget Details
 
@@ -55,18 +55,18 @@ Open **Budgets** → select `raki-monthly-budget` to view the details and check 
 
 - **Actual cost > 12.5%:** Triggers an alert when actual spending exceeds **12.5%** ($25.00) of the $200.00 budget.
 
-![image050.jpg](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.4-Cost-Monitoring-Alerts/image050.png)
+![image050.jpg](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.4-Cost-Monitoring-Alerts/image050.png)
 
 - **Actual cost > 25%:** Triggers an alert when actual spending exceeds **25%** ($50.00) of the $200.00 budget.
 
-![image051.jpg](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.4-Cost-Monitoring-Alerts/image051.png)
+![image051.jpg](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.4-Cost-Monitoring-Alerts/image051.png)
 
 - **Actual cost > 50%:** Triggers an alert when actual spending exceeds **50%** ($100.00) of the $200.00 budget.
 
-![image052.jpg](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.4-Cost-Monitoring-Alerts/image052.png)
+![image052.jpg](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.4-Cost-Monitoring-Alerts/image052.png)
 
 - **Actual cost > 75%:** Triggers an alert when actual spending exceeds **75%** ($150.00) of the $200.00 budget.
 
-![image053.jpg](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.4-Cost-Monitoring-Alerts/image053.png)
+![image053.jpg](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.4-Cost-Monitoring-Alerts/image053.png)
 
-![image054.jpg](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.4-Cost-Monitoring-Alerts/image054.png)
+![image054.jpg](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.4-Cost-Monitoring-Alerts/image054.png)

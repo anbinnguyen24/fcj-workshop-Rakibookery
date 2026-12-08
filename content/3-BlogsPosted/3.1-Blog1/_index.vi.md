@@ -33,7 +33,7 @@ Và mình thử một cách học khác:
 
 Bên cạnh đó là **IAM, CloudWatch, Internet Gateway và NAT Gateway** để xử lý access, monitoring và network
 
-![Architecture Diagram](/fcj-workshop-nhat/images/archnew.png)
+![Architecture Diagram](/fcj-workshop-Rakibookery/images/archnew.png)
 
 Mình gọi đây là **"production-ready architecture"** — đủ để phục vụ traffic thật, đủ để không bị đánh thức lúc 3 giờ sáng quá thường xuyên, và đủ bảo mật để không bị bypass bởi các attack cơ bản.
 

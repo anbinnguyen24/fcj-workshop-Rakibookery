@@ -212,21 +212,21 @@ Trong lab này, chúng ta sử dụng Asia Pacific (Singapore) region (ap-southe
 
 Để chuẩn bị cho môi trường làm workshop, chúng ta deploy CloudFormation template sau (click link): [PrivateLinkWorkshop ](https://us-east-1.console.aws.amazon.com/cloudformation/home?region=us-east-1#/stacks/quickcreate?templateURL=https://s3.us-east-1.amazonaws.com/reinvent-endpoints-builders-session/Nested.yaml&stackName=PLCloudSetup). Để nguyên các lựa chọn mặc định.
 
-![create stack](/fcj-workshop-nhat/images/5-Workshop/5.2-Prerequisite/cloudfomation_stack1.png)
+![create stack](/fcj-workshop-Rakibookery/images/5-Workshop/5.2-Prerequisite/cloudfomation_stack1.png)
 
 + Đặt tên cloudformation: RakiBookery-5-2-S3-Gateway
 + Chọn Create stack
 
-![create stack](/fcj-workshop-nhat/images/5-Workshop/5.2-Prerequisite/cloudfomation_stack2.png)
+![create stack](/fcj-workshop-Rakibookery/images/5-Workshop/5.2-Prerequisite/cloudfomation_stack2.png)
 
 Quá trình triển khai CloudFormation cần khoảng 15 phút để hoàn thành.
 
-![success](/fcj-workshop-nhat/images/5-Workshop/5.2-Prerequisite/cfsuccess.png)
+![success](/fcj-workshop-Rakibookery/images/5-Workshop/5.2-Prerequisite/cfsuccess.png)
 
 + VPCs đã được tạo
 
-![vpcs](/fcj-workshop-nhat/images/5-Workshop/5.2-Prerequisite/vpc.png)
+![vpcs](/fcj-workshop-Rakibookery/images/5-Workshop/5.2-Prerequisite/vpc.png)
 
 + 3 EC2s đã được tạo
 
-![EC2](/fcj-workshop-nhat/images/5-Workshop/5.2-Prerequisite/ec2.png)
+![EC2](/fcj-workshop-Rakibookery/images/5-Workshop/5.2-Prerequisite/ec2.png)

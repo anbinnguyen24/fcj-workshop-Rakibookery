@@ -40,7 +40,7 @@ hoặc API Gateway → Lambda → Amazon Bedrock (gợi ý sách).
 
 ### Kiến trúc tổng thể
 
-![AWS Diagram](/fcj-workshop-nhat/images/5-Workshop/5.1-Workshop-overview/aws_diagram.jpg)
+![AWS Diagram](/fcj-workshop-Rakibookery/images/5-Workshop/5.1-Workshop-overview/aws_diagram.jpg)
 
 Kiến trúc RakiBookery được chia thành các lớp chính:
 
@@ -85,7 +85,7 @@ RDS được đặt trong private subnet, có encryption và backup. Secrets Man
 
 ### Kiến trúc triển khai ECS
 
-![ECS Deploy Diagram](/fcj-workshop-nhat/images/5-Workshop/5.1-Workshop-overview/aws_diagram2.jpg)
+![ECS Deploy Diagram](/fcj-workshop-Rakibookery/images/5-Workshop/5.1-Workshop-overview/aws_diagram2.jpg)
 
 
 Hệ thống sử dụng **ECS Cluster (Fargate)** với:

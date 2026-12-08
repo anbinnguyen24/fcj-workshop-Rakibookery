@@ -18,7 +18,7 @@ Open **CloudFront Console → Distributions** and select **Create distribution**
 
 **Domain (Route 53 managed domain – optional):** Leave blank because the project uses the default `*.cloudfront.net` URL provided by AWS.
 
-![134447.png](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.2-CloudFront-CDN-Setup/134447.png)
+![134447.png](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.2-CloudFront-CDN-Setup/134447.png)
 
 ### 5.6.2.2. Configure the S3 Origin and OAC
 
@@ -34,14 +34,14 @@ Open **CloudFront Console → Distributions** and select **Create distribution**
 
 **Cache settings:** Keep **Use recommended cache settings tailored to serving S3 content**.
 
-![134701.png](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.2-CloudFront-CDN-Setup/134701.png)
+![134701.png](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.2-CloudFront-CDN-Setup/134701.png)
 
 ### 5.6.2.3. Adjust the ALB Origin
 
 After creation, go to **Distributions**, select the distribution just created, open the **Origins** tab, and edit the linked Elastic Load Balancing origin. Set *Protocol* to **HTTP only** to match the current ALB/API setup and avoid communication errors or `400 Bad Request` responses caused by a protocol mismatch.
 
-![134711.png](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.2-CloudFront-CDN-Setup/134711.png)
+![134711.png](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.2-CloudFront-CDN-Setup/134711.png)
 
-![135129.png](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.2-CloudFront-CDN-Setup/135129.png)
+![135129.png](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.2-CloudFront-CDN-Setup/135129.png)
 
 Wait until the distribution status is **Enabled** and the update is complete, then open the actual deployed URL.

@@ -35,7 +35,7 @@ This post won't just dump hundreds of lines of boilerplate code for you to copy-
 
 To understand why these behaviors occur, we need to examine how Boto3 communicates with DynamoDB storage partitions:
 
-![aws-architecture](/fcj-workshop-nhat/images/aws_blog3.png)
+![aws-architecture](/fcj-workshop-Rakibookery/images/aws_blog3.png)
 
 ### 1. Overall Data Extraction Flow Architecture
 

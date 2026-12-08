@@ -22,11 +22,11 @@ After completing this section, the system will meet the following requirements:
 3. Select **Dashboards**.
 4. Click **Create dashboard**.
 
-![Figure 66.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image066.png)
+![Figure 66.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image066.png)
 
 5. Enter a Dashboard name (for example: `raki-operational-dashboard`).
 
-![Figure 67.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image067.png)
+![Figure 67.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image067.png)
 
 6. Select the option to create a new Dashboard.
 7. If a Dashboard JSON template has already been prepared:
@@ -42,12 +42,12 @@ After completing this section, the system will meet the following requirements:
 
 1. Open the Dashboard, select the newly created `raki-operational-dashboard`, and click **Add widget**.
 
-![Figure 69.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image069.png)
+![Figure 69.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image069.png)
 
 2. Select Data type: **Metrics**, Preferred experience: **Metrics Console**
 
 3. Select Widget type: **Line**
-![Figure 69.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image069.png)
+![Figure 69.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image069.png)
 
 4. Click **Next**, then navigate to **ECS → ClusterName, ServiceName**
 
@@ -55,11 +55,11 @@ After completing this section, the system will meet the following requirements:
    - CPU Utilization
    - Memory Utilization
 
-![Figure 70.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image070.png)
+![Figure 70.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image070.png)
 
 6. Enter an appropriate Widget name and click **Create widget**.
 
-![Figure 76.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image076.png)
+![Figure 76.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image076.png)
 
 ---
 
@@ -67,7 +67,7 @@ After completing this section, the system will meet the following requirements:
 
 1. Open the Dashboard, select the newly created `raki-operational-dashboard`, and click **Add widget**.
 
-![Figure 71.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image071.png)
+![Figure 71.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image071.png)
 
 2. Select Data type: **Metrics**, Preferred experience: **Metrics Console**
 
@@ -75,7 +75,7 @@ After completing this section, the system will meet the following requirements:
 
 4. Select **CloudWatch Metrics**, then click **Next**.
 
-![Figure 72.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image072.png)
+![Figure 72.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image072.png)
 
 5. Select **Per AppELB, per AZ, per TG Metrics**, then add the following Metrics based on the Target Group configuration from the previous stage:
    - Healthy Host Count
@@ -84,11 +84,11 @@ After completing this section, the system will meet the following requirements:
    - Request Count
    - HTTPCode_Target_5XX_Count
 
-![Figure 72.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image072.png)
+![Figure 72.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image072.png)
 
 6. Enter an appropriate Widget name and click **Create widget**.
 
-![Figure 74.](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image074.png)
+![Figure 74.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image074.png)
 
 ---
 
@@ -96,7 +96,7 @@ After completing this section, the system will meet the following requirements:
 
 1. Open the Dashboard, select the newly created `raki-operational-dashboard`, and click **Add widget**.
 
-![CloudWatch dashboard before adding the S3 widget](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image071.png)
+![CloudWatch dashboard before adding the S3 widget](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image071.png)
 
 2. Select Data type: **Metrics**, Preferred experience: **Metrics Console**
 
@@ -104,7 +104,7 @@ After completing this section, the system will meet the following requirements:
 
 4. Select **CloudWatch Metrics**, then click **Next**.
 
-![Choose a line chart in the Add widget dialog](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/Screenshot%202026-11-25%20162340.png)
+![Choose a line chart in the Add widget dialog](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/Screenshot%202026-11-25%20162340.png)
 
 5. In the **Browse** window, select the **S3** namespace, then select the Bucket to monitor.
 
@@ -112,11 +112,11 @@ After completing this section, the system will meet the following requirements:
    - **BucketSizeBytes**
    - **NumberOfObjects**
 
-![Select BucketSizeBytes and NumberOfObjects for the S3 buckets](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image073.png)
+![Select BucketSizeBytes and NumberOfObjects for the S3 buckets](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image073.png)
 
 5. Enter an appropriate Widget name and click **Create widget**.
 
-![CloudWatch chart showing the number of S3 objects](/fcj-workshop-nhat/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image075.png)
+![CloudWatch chart showing the number of S3 objects](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image075.png)
 
 ---
 
