@@ -78,7 +78,7 @@ Sau khi hoàn thành phần này, hệ thống sẽ đáp ứng các yêu cầu 
 
 ![Hình 72.](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.3-CloudWatch-Dashboard/image072.png)
 
-5. Chọn **Per AppELB, per AZ, per TG Metrics**, thêm các Metrics sau dựa vào cấu hình Targer Group ở giai đoạn trước:
+5. Chọn **Per AppELB, per AZ, per TG Metrics**, thêm các Metrics sau dựa vào cấu hình Target Group ở giai đoạn trước:
    - Healthy Host Count
    - UnHealthy Host Count
    - Target Response Time

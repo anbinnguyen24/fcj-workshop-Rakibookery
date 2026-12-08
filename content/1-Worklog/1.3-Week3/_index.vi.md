@@ -25,7 +25,7 @@ pre: " <b> 1.3. </b> "
 ### Kết quả đạt được tuần 3:
 
 &emsp;◉ Thứ 2:
-<br>&emsp;&emsp;○ Hiểu được các khái niệm cơ bản về  AWS Virtual Private Cloud.
+<br>&emsp;&emsp;○ Hiểu được các khái niệm cơ bản về AWS Virtual Private Cloud.
 <br>&emsp;&emsp;○ Nắm được sơ về khái niệm và kiến trúc mạng ảo Amazon VPC
 <br>&emsp;&emsp;○ Nắm sơ bộ nguyên lý cấp quyền truy cập Internet với Internet Gateway, NAT Gateway và kết nối nội bộ bằng VPC Endpoint.
 

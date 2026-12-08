@@ -16,7 +16,7 @@ Mở CloudFront Console → Distributions và chọn Create distribution, sau đ
 
 **Distribution type:** Giữ tùy chọn **Single website or app**.
 
-**Domain (Route 53 manage   d domain – optional):** Để trống vì dự án dùng URL mặc định `*.cloudfront.net` do AWS cấp.
+**Domain (Route 53 managed domain – optional):** Để trống vì dự án dùng URL mặc định `*.cloudfront.net` do AWS cấp.
 
 ![134447.png](/fcj-workshop-Rakibookery/images/5-Workshop/5.6-Operations/5.6.2-CloudFront-CDN-Setup/134447.png)
 

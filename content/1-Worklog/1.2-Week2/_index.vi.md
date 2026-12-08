@@ -10,7 +10,7 @@ pre: " <b> 1.2. </b> "
 
 * Tìm hiểu về Cloud Computing và nền tảng Amazon Web Services (AWS).
 * Xem video nội dung lý thuyết của module 01 trên youtube AWS Study Group.
-* Đọc tài liệu thêm về Well-architectured framework
+* Đọc tài liệu thêm về Well-Architected Framework
 * Thực hiện nghiên cứu quản lý chi phí với AWS Budget
 
 

@@ -19,7 +19,7 @@ In this workshop, you learned architecture patterns for accessing Amazon S3 with
 
 ![hosted zone](/images/5-Workshop/5.6-Cleanup/vpc.png)
 
-4. Open the CloudFormation console  and delete the two CloudFormation Stacks that you created for this lab:
+4. Open the CloudFormation console and delete the two CloudFormation Stacks that you created for this lab:
 + PLOnpremSetup
 + PLCloudSetup
 

@@ -35,4 +35,4 @@ Về thái độ làm việc, em cố gắng hoàn thành phần việc được
 
 Về vai trò trong nhóm, em chủ yếu nhận task được giao — setup VPC, tạo ECS Cluster và Task Definition — và hoàn thành phần đó. Em ít chủ động đặt câu hỏi hoặc đóng góp ý kiến ngoài phần việc của mình. Điều này khiến em hiểu dự án theo chiều rộng nhưng không sâu, biết phần mình làm là gì nhưng chưa nắm rõ tại sao lại thiết kế như vậy hay phần đó kết nối với các thành phần khác ra sao và giả sử nếu như đổi cấu trúc đó đi thì có vấn đề gì xảy ra.
 
-Sau 8 tuần, em thấy mình bắt đầu hiểu được bức tranh tổng thể của AWS trong dự án hơn so với lúc bắt đầu. Nhưng mức độ hiểu vẫn còn nông , chưa biết các dịch vụ là gì, làm được theo hướng dẫn, nhưng chưa đến mức tự thiết kế. Em nghĩ đó là những điểm yếu em cần cải thiện trong tương lai.
+Sau 8 tuần, em thấy mình bắt đầu hiểu được bức tranh tổng thể của AWS trong dự án hơn so với lúc bắt đầu. Nhưng mức độ hiểu vẫn còn nông, chưa biết các dịch vụ là gì, làm được theo hướng dẫn, nhưng chưa đến mức tự thiết kế. Em nghĩ đó là những điểm yếu em cần cải thiện trong tương lai.

@@ -26,7 +26,7 @@ pre: " <b> 1.5. </b> "
 
 
 &emsp;◉ Thứ 5:
-<br>&emsp;&emsp;○ Hoàn thành phần task tạo ECS Cluster và Task Definition cho dự án Rakibookry.
+<br>&emsp;&emsp;○ Hoàn thành phần task tạo ECS Cluster và Task Definition cho dự án Rakibookery.
 <br>&emsp;&emsp;○ Tiến hành task đúng tiến độ và đạt được mục đích đã đề ra như trong kế hoạch.
 
 
