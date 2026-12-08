@@ -83,3 +83,4 @@ Over the three days I produced three artifacts: an Agentic Cloud Review, an Inci
 ![Prove It Day 03 Arena - Photo 2](/images/event61.jpg)
 ![Prove It Day 03 Arena - Photo 3](/images/event62.jpg)
 ![Prove It Day 03 Arena - Photo 4](/images/event63.jpg)
+![Prove It Day 03 Arena - Photo 5](/images/vanan_avatar.jpg)

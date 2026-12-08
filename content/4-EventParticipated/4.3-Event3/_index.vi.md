@@ -82,3 +82,4 @@ Sau ba ngày mình có ba sản phẩm: Agentic Cloud Review, Incident Report v�
 ![Prove It Day 03 Arena - Photo 2](/images/event61.jpg)
 ![Prove It Day 03 Arena - Photo 3](/images/event62.jpg)
 ![Prove It Day 03 Arena - Photo 4](/images/event63.jpg)
+![Prove It Day 03 Arena - Photo 5](/images/vanan_avatar.jpg)
